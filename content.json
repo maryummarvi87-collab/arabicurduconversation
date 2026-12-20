@@ -1,5 +1,5 @@
 {
- "version": 355,
+ "version": 356,
  "updated": "2026-12-20",
  "lessons": [
   {
@@ -1775,6 +1775,31 @@
      "title": "آلَاتُ الْمُوسِيقَى — موسیقی کے آلات",
      "subtitle": "عربی انگلش اردو بول چال — سواں سبق",
      "body": "آلَاتُ الْمُوسِيقَى — ālātu al-mūsīqā — Musical Instruments — موسیقی کے آلات\n\nآلَةُ نَفْخٍ مُوسِيقِيَّةٌ — ālatu nafkhin mūsīqiyyatun — Flute — بانسری\nمِزْمَارٌ — mizmārun — Clarinet — شہنائی\nكَمَانٌ — kamānun — Violin — وائلین، بیلا\nقِيثَارٌ — qīthārun — Harp — سارنگی\nسِيتَارٌ — sītārun — Sitar — ستار\nغِيتَارٌ — ghītārun — Guitar — گٹار\nقَدَمِيَّةٌ — qadamiyyatun — Harmonium — ہارمونیم\nبِيَانُو — biyānū — Piano — پیانو\nهَرْمُونِيكَا — harmūnīkā — Mouth-organ — بین باجا\nبُوقٌ — būqun — Bugle — بگل\nطَبْلٌ — tablun — Drum — ڈھول\nطَبْلَةٌ صَغِيرَةٌ — tablatun saghīratun — Tomtom — ڈھولک\nدُفٌّ — duffun — Tabor — طبلہ\nجَرَسٌ — jarasun — Bell — گھنٹی\nمِذْيَاعٌ — midhyāʿun — Microphone — ریڈیو، مائک"
+    },
+    {
+     "title": "التَّسْلِيَةُ وَالْهِوَايَاتُ — تفریح اور مشغلے",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو پہلا سبق",
+     "body": "التَّسْلِيَةُ وَالْهِوَايَاتُ — at-tasliyatu wālhiwāyātu — Recreation and Hobbies — تفریح اور مشغلے\n\nسِبَاقُ الْخَيَالِ — sibāqu al-khayāli — Horse riding — گھڑ سواری\nسِبَاقُ الْحِصَانِ — sibāqu al-hisāni — Horse racing — گھڑ دوڑ\nالْجُوكِي رَاكِبُ حِصَانِ السَّبَاقِ — al-jūkī rākibu hisāni as-sabāqi — Jockey — پیشہ ور گھڑ سوار\nسَرْجٌ — sarjun — Saddle — زین\nعِنَانٌ — ʿinānun — Reins — باگ، لگام\nلِجَامٌ، مِكْبَحٌ — lijāmun, mikbahun — Bridle — لگام\nشَكِيمَةُ اللِّجَامِ — shakīmatu al-lijāmi — Bit — لگام کا دھاتی دہانہ\nرِكَابُ السَّرْجِ — rikābu as-sarji — Stirrup — رکاب"
+    },
+    {
+     "title": "كُرَةُ الْقَدَمِ — فٹ بال",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو دوسرا سبق",
+     "body": "كُرَةُ الْقَدَمِ — kuratu al-qadami — Football — فٹ بال\n\nمَلْعَبٌ — malʿabun — Stadium — اسٹیڈیم\nحَكَمٌ — hakamun — Referee — ریفری\nصَفَّارَةٌ — saffāratun — Whistle — سیٹی\nالْمَرْمَى، الْهَدَفُ — al-marmā, al-hadafu — Goal — گول\nخَطُّ الْمَرْمَى — khattu al-marmā — Goal line — گول لائن\nمِنْطَقَةُ الْمَرْمَى — mintaqatu al-marmā — Goal area — گول کرنے کی جگہ\nخَطُّ التَّمَاسِ — khattu at-tamāsi — Touch line — وہ لکیر جو کھیل کے میدان کی حد بندی کرتی ہے\nحَارِسُ الْمَرْمَى — hārisu al-marmā — Goal keeper — گول کیپر\nظَهِيرٌ أَيْمَنُ — zahīrun aymanu — Right back — رائٹ بیک\nظَهِيرٌ أَيْسَرُ — zahīrun aysaru — Left back — لیفٹ بیک\nسَاعِدُ الدِّفَاعِ الْأَيْمَنِ — sāʿidu ad-difāʿi al-ʾaymani — Right half — رائٹ ہاف\nسَاعِدُ الدِّفَاعِ الْأَيْسَرِ — sāʿidu ad-difāʿi al-ʾaysari — Left half — لیفٹ ہاف\nدِفَاعُ الْوَسَطِ — difāʿu al-wasati — Center half — سینٹر ہاف\nمُتَوَسِّطُ الْهُجُومِ — mutawassitu al-hujūmi — Center forward — سینٹر فارورڈ"
+    },
+    {
+     "title": "لُعْبَةُ الْكِرِيكِتِ — کرکٹ کا کھیل",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو تیسرا سبق",
+     "body": "لُعْبَةُ الْكِرِيكِتِ — luʿbatu al-kirīkiti — Cricket — کرکٹ کا کھیل\n\nضَارِبُ الْكُرَةِ — dāribu al-kurati — Batsman — بلے باز\nمِضْرَبٌ — midrabun — Bat — بلا\nالْعِصِيُّ — al-ʿisiyyu — Bails — بیلز (گلیاں)\nهَدَفٌ: مَجْمُوعَةُ الْعِصِيِّ — hadafun: majmūʿatu al-ʿisiyyi — Wicket / stumps — وکٹ\nكُرَةُ الْكِرِيكِتِ — kuratu al-kirīkiti — Cricket ball — کرکٹ بال\nحَارِسُ الْمَرْمَى — hārisu al-marmā — Wicket-keeper — وکٹ کیپر\nدِرْعٌ لِوِقَايَةِ السَّاقِ — dirʿun liwiqāyati as-sāqi — Pad — پیڈ\nرَمْيَةُ الْكُرَةِ — ramyatu al-kurati — Pitch — پچ\nرَامِي الْكُرَةِ — rāmī al-kurati — Bowler — گیند باز، بولر\nمُدَافِعٌ — mudāfiʿun — Fielder — فیلڈر\nحَكَمٌ — hakamun — Umpire — امپائر\nخَطٌّ عَلَى أَرْضِ الْمَلْعَبِ — khattun ʿalā ardi al-malʿabi — Crease — کریز\nمُبَارَاةُ الْكِرِيكِتِ — mubārātu al-kirīkiti — Cricket match — کرکٹ میچ"
+    },
+    {
+     "title": "التِّنِسُ — ٹینس",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو چوتھا سبق",
+     "body": "التِّنِسُ — at-tinisu — Tennis — ٹینس\n\nمَلْعَبُ التِّنِسِ — malʿabu at-tinisi — Tennis court — ٹینس کورٹ\nشَبَكَةٌ — shabakatun — Net — نیٹ\nالْبَادِئُ بِضَرْبِ الْكُرَةِ — al-bādiʾu bidarbi al-kurati — Server — سرور (گیند کو کھیل میں لانے والا)\nخَطُّ الْبَدْءِ — khattu al-badʾi — Service line — سروس لائن\nمِضْرَبٌ — midrabun — Racket — ریکٹ\nكُرَةُ التِّنِسِ — kuratu at-tinisi — Tennis ball — ٹینس بال"
+    },
+    {
+     "title": "الْمُلَاكَمَةُ — باکسنگ",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو پانچواں سبق",
+     "body": "الْمُلَاكَمَةُ — al-mulākamatu — Boxing — باکسنگ\n\nمُلَاكِمٌ — mulākimun — Boxer — باکسر (مکے باز)\nمُصَارَعَةٌ — musāraʿatun — Wrestling — کشتی\nمُصَارِعٌ — musāriʿun — Wrestler — پہلوان\nحَلْبَةٌ — halbatun — Ring — اکھاڑا\nالْجُودُو — al-jūdū — Judo — جوڈو (جاپانی کشتی)\nبِزَّةُ الْجُودُو — bizzatu al-jūdū — Judo suit — جوڈو کا لباس"
     }
    ]
   }
@@ -136610,6 +136635,446 @@
    "gr": "",
    "en": "to become like stone; to make a chamber",
    "tr": "لازم و متعدی"
+  },
+  {
+   "fa": "هوايات",
+   "v": "هِوَايَاتٌ",
+   "ro": "hiwāyātun",
+   "ur": "مشغلے",
+   "pos": "اسم",
+   "root": "ه و ي",
+   "pl": "",
+   "en": "hobbies",
+   "tr": ""
+  },
+  {
+   "fa": "تنس",
+   "v": "تِنِسٌ",
+   "ro": "tinisun",
+   "ur": "ٹینس",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "tennis",
+   "tr": ""
+  },
+  {
+   "fa": "سباق الخيال",
+   "v": "سِبَاقُ الْخَيَالِ",
+   "ro": "sibāqu al-khayāli",
+   "ur": "گھڑ سواری",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Horse riding",
+   "tr": ""
+  },
+  {
+   "fa": "سباق الحصان",
+   "v": "سِبَاقُ الْحِصَانِ",
+   "ro": "sibāqu al-hisāni",
+   "ur": "گھڑ دوڑ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Horse racing",
+   "tr": ""
+  },
+  {
+   "fa": "الجوكي راكب حصان السباق",
+   "v": "الْجُوكِي رَاكِبُ حِصَانِ السَّبَاقِ",
+   "ro": "al-jūkī rākibu hisāni as-sabāqi",
+   "ur": "پیشہ ور گھڑ سوار",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Jockey",
+   "tr": ""
+  },
+  {
+   "fa": "سرج",
+   "v": "سَرْجٌ",
+   "ro": "sarjun",
+   "ur": "زین",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Saddle",
+   "tr": ""
+  },
+  {
+   "fa": "عنان",
+   "v": "عِنَانٌ",
+   "ro": "ʿinānun",
+   "ur": "باگ، لگام",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Reins",
+   "tr": ""
+  },
+  {
+   "fa": "لجام",
+   "v": "لِجَامٌ",
+   "ro": "lijāmun",
+   "ur": "لگام",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Bridle",
+   "tr": ""
+  },
+  {
+   "fa": "مكبح",
+   "v": "مِكْبَحٌ",
+   "ro": "mikbahun",
+   "ur": "لگام",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Bridle",
+   "tr": ""
+  },
+  {
+   "fa": "شكيمة اللجام",
+   "v": "شَكِيمَةُ اللِّجَامِ",
+   "ro": "shakīmatu al-lijāmi",
+   "ur": "لگام کا دھاتی دہانہ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Bit",
+   "tr": ""
+  },
+  {
+   "fa": "ركاب السرج",
+   "v": "رِكَابُ السَّرْجِ",
+   "ro": "rikābu as-sarji",
+   "ur": "رکاب",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Stirrup",
+   "tr": ""
+  },
+  {
+   "fa": "خط المرمى",
+   "v": "خَطُّ الْمَرْمَى",
+   "ro": "khattu al-marmā",
+   "ur": "گول لائن",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Goal line",
+   "tr": ""
+  },
+  {
+   "fa": "منطقة المرمى",
+   "v": "مِنْطَقَةُ الْمَرْمَى",
+   "ro": "mintaqatu al-marmā",
+   "ur": "گول کرنے کی جگہ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Goal area",
+   "tr": ""
+  },
+  {
+   "fa": "خط التماس",
+   "v": "خَطُّ التَّمَاسِ",
+   "ro": "khattu at-tamāsi",
+   "ur": "وہ لکیر جو کھیل کے میدان کی حد بندی کرتی ہے",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Touch line",
+   "tr": ""
+  },
+  {
+   "fa": "ظهير أيمن",
+   "v": "ظَهِيرٌ أَيْمَنُ",
+   "ro": "zahīrun aymanu",
+   "ur": "رائٹ بیک",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Right back",
+   "tr": ""
+  },
+  {
+   "fa": "ظهير أيسر",
+   "v": "ظَهِيرٌ أَيْسَرُ",
+   "ro": "zahīrun aysaru",
+   "ur": "لیفٹ بیک",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Left back",
+   "tr": ""
+  },
+  {
+   "fa": "ساعد الدفاع الأيمن",
+   "v": "سَاعِدُ الدِّفَاعِ الْأَيْمَنِ",
+   "ro": "sāʿidu ad-difāʿi al-ʾaymani",
+   "ur": "رائٹ ہاف",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Right half",
+   "tr": ""
+  },
+  {
+   "fa": "ساعد الدفاع الأيسر",
+   "v": "سَاعِدُ الدِّفَاعِ الْأَيْسَرِ",
+   "ro": "sāʿidu ad-difāʿi al-ʾaysari",
+   "ur": "لیفٹ ہاف",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Left half",
+   "tr": ""
+  },
+  {
+   "fa": "دفاع الوسط",
+   "v": "دِفَاعُ الْوَسَطِ",
+   "ro": "difāʿu al-wasati",
+   "ur": "سینٹر ہاف",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Center half",
+   "tr": ""
+  },
+  {
+   "fa": "متوسط الهجوم",
+   "v": "مُتَوَسِّطُ الْهُجُومِ",
+   "ro": "mutawassitu al-hujūmi",
+   "ur": "سینٹر فارورڈ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Center forward",
+   "tr": ""
+  },
+  {
+   "fa": "ضارب الكرة",
+   "v": "ضَارِبُ الْكُرَةِ",
+   "ro": "dāribu al-kurati",
+   "ur": "بلے باز",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Batsman",
+   "tr": ""
+  },
+  {
+   "fa": "مضرب",
+   "v": "مِضْرَبٌ",
+   "ro": "midrabun",
+   "ur": "بلا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Bat",
+   "tr": ""
+  },
+  {
+   "fa": "عصي",
+   "v": "الْعِصِيُّ",
+   "ro": "al-ʿisiyyu",
+   "ur": "بیلز (گلیاں)",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Bails",
+   "tr": ""
+  },
+  {
+   "fa": "مجموعة العصي",
+   "v": "مَجْمُوعَةُ الْعِصِيِّ",
+   "ro": "majmūʿatu al-ʿisiyyi",
+   "ur": "وکٹ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Wicket / stumps",
+   "tr": ""
+  },
+  {
+   "fa": "كرة الكريكت",
+   "v": "كُرَةُ الْكِرِيكِتِ",
+   "ro": "kuratu al-kirīkiti",
+   "ur": "کرکٹ بال",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Cricket ball",
+   "tr": ""
+  },
+  {
+   "fa": "درع لوقاية الساق",
+   "v": "دِرْعٌ لِوِقَايَةِ السَّاقِ",
+   "ro": "dirʿun liwiqāyati as-sāqi",
+   "ur": "پیڈ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Pad",
+   "tr": ""
+  },
+  {
+   "fa": "رمية الكرة",
+   "v": "رَمْيَةُ الْكُرَةِ",
+   "ro": "ramyatu al-kurati",
+   "ur": "پچ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Pitch",
+   "tr": ""
+  },
+  {
+   "fa": "رامي الكرة",
+   "v": "رَامِي الْكُرَةِ",
+   "ro": "rāmī al-kurati",
+   "ur": "گیند باز، بولر",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Bowler",
+   "tr": ""
+  },
+  {
+   "fa": "مدافع",
+   "v": "مُدَافِعٌ",
+   "ro": "mudāfiʿun",
+   "ur": "فیلڈر",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Fielder",
+   "tr": ""
+  },
+  {
+   "fa": "خط على أرض الملعب",
+   "v": "خَطٌّ عَلَى أَرْضِ الْمَلْعَبِ",
+   "ro": "khattun ʿalā ardi al-malʿabi",
+   "ur": "کریز",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Crease",
+   "tr": ""
+  },
+  {
+   "fa": "مباراة الكريكت",
+   "v": "مُبَارَاةُ الْكِرِيكِتِ",
+   "ro": "mubārātu al-kirīkiti",
+   "ur": "کرکٹ میچ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Cricket match",
+   "tr": ""
+  },
+  {
+   "fa": "ملعب التنس",
+   "v": "مَلْعَبُ التِّنِسِ",
+   "ro": "malʿabu at-tinisi",
+   "ur": "ٹینس کورٹ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Tennis court",
+   "tr": ""
+  },
+  {
+   "fa": "البادئ بضرب الكرة",
+   "v": "الْبَادِئُ بِضَرْبِ الْكُرَةِ",
+   "ro": "al-bādiʾu bidarbi al-kurati",
+   "ur": "سرور (گیند کو کھیل میں لانے والا)",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Server",
+   "tr": ""
+  },
+  {
+   "fa": "خط البدء",
+   "v": "خَطُّ الْبَدْءِ",
+   "ro": "khattu al-badʾi",
+   "ur": "سروس لائن",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Service line",
+   "tr": ""
+  },
+  {
+   "fa": "كرة التنس",
+   "v": "كُرَةُ التِّنِسِ",
+   "ro": "kuratu at-tinisi",
+   "ur": "ٹینس بال",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Tennis ball",
+   "tr": ""
+  },
+  {
+   "fa": "ملاكم",
+   "v": "مُلَاكِمٌ",
+   "ro": "mulākimun",
+   "ur": "باکسر (مکے باز)",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Boxer",
+   "tr": ""
+  },
+  {
+   "fa": "مصارع",
+   "v": "مُصَارِعٌ",
+   "ro": "musāriʿun",
+   "ur": "پہلوان",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Wrestler",
+   "tr": ""
+  },
+  {
+   "fa": "حلبة",
+   "v": "حَلْبَةٌ",
+   "ro": "halbatun",
+   "ur": "اکھاڑا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Ring",
+   "tr": ""
+  },
+  {
+   "fa": "جودو",
+   "v": "الْجُودُو",
+   "ro": "al-jūdū",
+   "ur": "جوڈو (جاپانی کشتی)",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Judo",
+   "tr": ""
+  },
+  {
+   "fa": "بزة الجودو",
+   "v": "بِزَّةُ الْجُودُو",
+   "ro": "bizzatu al-jūdū",
+   "ur": "جوڈو کا لباس",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Judo suit",
+   "tr": ""
   }
  ],
  "sentences": [
