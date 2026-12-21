@@ -1,5 +1,5 @@
 {
- "version": 364,
+ "version": 365,
  "updated": "2026-12-21",
  "lessons": [
   {
@@ -1850,6 +1850,31 @@
      "title": "طُيُورٌ بَرِّيَّةٌ — جنگلی پرندے",
      "subtitle": "عربی انگلش اردو بول چال — ایک سو دسواں سبق",
      "body": "طُيُورٌ بَرِّيَّةٌ — tuyūrun barriyyatun — Wild Birds — جنگلی پرندے\n\nنَسْرٌ — nasrun — Vulture — گدھ\nصَقْرٌ — saqrun — Hawk, falcon — شکرا\nعَنْدَلِيبٌ — ʿandalībun — Nightingale — بلبل\nحِدَأَةٌ — hidaʾatun — Kite — چیل\nعُقَابٌ — ʿuqābun — Eagle — شاہین\nنَعَامَةٌ — naʿāmatun — Ostrich — شتر مرغ\nبُومَةٌ — būmatun — Owl — اُلّو\nبَطَّةٌ — battatun — Duck — بطخ\nهُدْهُدٌ — hudhudun — Hoopoe — ہدہد\nحَجَلٌ — hajalun — Partridge — چکور\nخُفَّاشٌ — khuffāshun — Bat — چمگادڑ\nسُسُنٌ — susunun — Cuckoo — کوئل\nلَبَاعَةٌ — labāʿatun — Eagle — عقاب\nيَمَامَةٌ — yamāmatun — Dove, pigeon — فاختہ\nغُرَابٌ — ghurābun — Crow — کوا\nعُصْفُورٌ — ʿusfūrun — Sparrow — چڑیا، گوریا\nسُنُونُو — sunūnū — Swallow — ابابیل\nطَائِرُ الْكَنَارِي — tāʾiru al-kanārī — Canary — بلبل زرد\nحَبَّاكٌ — habbākun — Weaver bird — بیا"
+    },
+    {
+     "title": "حَيَوَانَاتٌ أَلِيفَةٌ — پالتو جانور",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو گیارھواں سبق",
+     "body": "حَيَوَانَاتٌ أَلِيفَةٌ — hayawānātun alīfatun — Domestic Animals — پالتو جانور\n\nكَلْبٌ — kalbun — Dog — کتا\nقِطَّةٌ — qittatun — Cat — بلی\nبَقَرَةٌ — baqaratun — Cow — گائے\nحِمَارٌ — himārun — Donkey, ass — گدھا\nأَتَانٌ — atānun — She-ass — گدھی\nحِصَانٌ — hisānun — Horse — گھوڑا\nفَرَسٌ — farasun — Mare — ٹٹو، گھوڑی\nبَغْلٌ — baghlun — Mule — خچر\nثَوْرٌ — thawrun — Ox — بیل\nجَامُوسٌ — jāmūsun — Buffalo — بھینس\nغَنَمٌ — ghanamun — Sheep — بھیڑ\nكَبْشٌ — kabshun — Ram — مینڈھا\nنَعْجَةٌ — naʿjatun — Ewe — بھیڑ (مادہ)\nشَاةٌ — shātun — She-goat — بکری\nجَمَلٌ — jamalun — Camel — اونٹ\nأَرْنَبٌ — arnabun — Rabbit — خرگوش\nمَاعِزٌ — māʿizun — He-goat — بکرا\nشَاةٌ — shātun — She-goat — بکری\nعِجْلٌ — ʿijlun — Calf — بچھڑا\nعِجْلَةٌ — ʿijlatun — She-calf — بچیا\nخَرُوفٌ — kharūfun — Sheep — بھیڑ\nكَلْبُ صَيْدٍ — kalbu saydin — Hound — شکاری کتا\nكَلْبَةٌ — kalbatun — Bitch — کتیا\nهُرَيْرَةٌ — hurayratun — Kitten — بلی کا بچہ"
+    },
+    {
+     "title": "طُيُورٌ دَاجِنَةٌ — پالتو پرندے",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو بارھواں سبق",
+     "body": "طُيُورٌ دَاجِنَةٌ — tuyūrun dājinatun — Domestic Birds — پالتو پرندے\n\nبَبْغَاءُ — babghāʾu — Parrot — طوطا\nطَاوُوسٌ — tāwūsun — Peacock — مور\nطَاوُوسَةٌ — tāwūsatun — Peahen — مورنی\nدِيكٌ — dīkun — Cock — مرغ\nدَجَاجَةٌ — dajājatun — Hen — مرغی\nتُدْرُجٌ — tudrujun — Partridge — تیتر\nحَمَامٌ - حَمَامَةٌ — hamāmun - hamāmatun — Pigeon — کبوتر (کبوتری)\nبَطٌّ (نر) — battun (nr) — Drake — بطخ\nبَطَّةٌ (مادہ) — battatun (mdہ) — Duck — بطخ\nبُطَيْطَةٌ — butaytatun — Duckling — بطخ کا بچہ\nسُمَانَىٰ — sumānā — Quail — بٹیر"
+    },
+    {
+     "title": "حَشَرَاتٌ وَزَوَاحِفُ — کیڑے اور رینگنے والے جانور",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو تیرھواں سبق",
+     "body": "حَشَرَاتٌ وَزَوَاحِفُ — hasharātun wazawāhifu — Insects and Reptiles — کیڑے اور رینگنے والے جانور\n\nنَمْلَةٌ — namlatun — Ant — چیونٹی\nدُودَةٌ — dūdatun — Worm — کیڑا\nبَعُوضَةٌ — baʿūdatun — Mosquito — مچھر\nصُرْصُورٌ — sursūrun — Cockroach — لال بیگ، کاکروچ\nفَرَاشَةٌ — farāshatun — Butterfly — تتلی\nدُودَةُ الْقَزِّ — dūdatu al-qazzi — Silkworm — ریشم کا کیڑا\nنَحْلٌ — nahlun — Honey-bee — شہد کی مکھی\nزُنْبُورٌ — zunbūrun — Hornet, Wasp — بھڑ\nذُبَابٌ — dhubābun — Fly — مکھی\nعَنْكَبُوتٌ — ʿankabūtun — Spider — مکڑی\nعَقْرَبٌ — ʿaqrabun — Scorpion — بچھو\nثُعْبَانٌ — thuʿbānun — Snake — سانپ\nأُمُّ أَرْبَعَةٍ وَأَرْبَعِينَ — ummu arbaʿatin waʾarbaʿīna — Centipede — کنکھجورا\nحِرْبَاءُ — hirbāʾu — Chameleon — گرگٹ\nأَفْعَىٰ — afʿā — Snake, serpent — سانپ\nلَفَّةُ الثُّعْبَانِ — laffatu ath-thuʿbāni — Coil of snake — سانپ کی کنڈلی\nلِسَانُ الْأَفْعَىٰ — lisānu al-ʾafʿā — Hood — پھن\nسِحْلِيَّةٌ — sihliyyatun — Lizard — چھپکلی\nعَظَاءَةٌ — ʿazāʾatun — Lizard — چھپکلی\nجَرَادٌ — jarādun — Locust — ٹڈی\nصَرَّارُ اللَّيْلِ — sarrāru al-layli — Cricket — جھینگر\nخُنْفَسَاءُ — khunfasāʾu — Beetle — بھونرا\nيَعْسُوبٌ — yaʿsūbun — Dragon fly — بھنبھیری\nدَبُّورٌ — dabbūrun — Wasp — تتیا\nعُثَّةٌ — ʿuththatun — Moth — پروانہ\nأَصَلَةٌ، أَفْعَىٰ كَبِيرَةٌ — asalatun, afʿā kabīratun — Boa — اژدھا\nبُرْغُوثٌ — burghūthun — Flea — پسو\nحُبَاحِبٌ، سِرَاجُ اللَّيْلِ — hubāhibun, sirāju al-layli — Glowworm — جگنو\nقَمْلَةٌ — qamlatun — Lice — جوں\nعَلَقٌ — ʿalaqun — Leech — جونک\nنَمْلَةٌ بَيْضَاءُ — namlatun baydāʾu — Termite / white ant — دیمک\nدُودَةُ الْحَرِيرِ — dūdatu al-harīri — Silk worm — ریشم کا کیڑا\nبَقٌّ - بَقَّةٌ — baqqun - baqqatun — Bug — کھٹمل\nصُؤَابَةٌ: قَمْلَةٌ صَغِيرَةٌ — suʾābatun: qamlatun saghīratun — Nit — لیکھ\nصِلٌّ: أَفْعَىٰ سَامَّةٌ — sillun: afʿā sāmmatun — Cobra — ناگ"
+    },
+    {
+     "title": "الْأَسْمَاكُ وَالْحَيَوَانَاتُ الْأُخْرَىٰ — مچھلیاں اور دوسرے جانور",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو چودھواں سبق",
+     "body": "الْأَسْمَاكُ وَالْحَيَوَانَاتُ الْأُخْرَىٰ — al-ʾasmāku wālhayawānātu al-ʾukhrā — Fish and other Animals — مچھلیاں اور دوسرے جانور\n\nسَمَكٌ — samakun — Fish — مچھلی\nسَمَكَةُ الْقِرْشِ — samakatu al-qirshi — Shark — شارک مچھلی\nأَبُو سَيْفٍ — abū sayfin — Swordfish — ابوسیف (ایک قسم کی مچھلی)\nسَمَكُ سُلَيْمَانَ — samaku sulaymāna — Salmon — سالمون (ایک قسم کی مچھلی)\nسَمَكَةُ الرَّنْجَةِ — samakatu ar-ranjati — Herring — رنگہ، خار ماہی\nثُعْبَانُ السَّمَكِ — thuʿbānu as-samaki — Eel — بام مچھلی\nقِنْدِيلُ الْبَحْرِ — qindīlu al-bahri — Jelly-fish — فالودہ مچھلی\nجَرَادُ الْبَحْرِ — jarādu al-bahri — Lobster — جھینگا مچھلی\nمَحَارَةٌ — mahāratun — Oyster — کستورا مچھلی\nسَرَطَانُ الْبَحْرِ — saratānu al-bahri — Crab — قیصانہ مچھلی\nحُوتٌ — hūtun — Whale — فیل ماہی (مچھلی)\nضِفْدَعٌ — difdaʿun — Frog — مینڈک\nبَزَّاقَةٌ — bazzāqatun — Slug — گھونگھا\nتِمْسَاحٌ — timsāhun — Crocodile — مگرمچھ\nسُلَحْفَاةٌ — sulahfātun — Tortoise — کچھوا\nسُلَحْفَاةٌ بَحْرِيَّةٌ — sulahfātun bahriyyatun — Turtle — سبز کچھوا\nقَوْقَعَةٌ — qawqaʿatun — Shell — کچھوے کا خول\nمَالِكُ الْحَزِينِ — māliku al-hazīni — Heron — بگلا\nبَجَعَةٌ — bajaʿatun — Swan — راج ہنس\nنَوْرَسٌ — nawrasun — Sea gull — مرغابی\nوَزَّةٌ — wazzatun — Goose — ہنس\nفَرَسُ الْمَاءِ — farasu al-māʾi — Hippopotamus — دریائی گھوڑا\nسَرَطَانٌ — saratānun — Crab — کیکڑا"
+    },
+    {
+     "title": "فِي الْقَرْيَةِ — گاؤں میں",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو پندرھواں سبق",
+     "body": "فِي الْقَرْيَةِ — fī al-qaryati — In the Village — گاؤں میں\n\nهَلْ يُمْكِنُنَا الْمُرُورُ مِنْ هُنَا؟ — hal yumkinunā al-murūru min hunā? — Can we pass from here? — کیا ہم یہاں سے گزر سکتے ہیں؟\nنَعَمْ، هَذَا مَمَرٌّ عَامٌّ. — naʿam, hadhā mamarrun ʿāmmun. — Yes, this is a public road. — ہاں، یہ ایک عام راستہ ہے۔\nهَلْ يَجِبُ الْحُصُولُ عَلَىٰ رُخْصَةٍ لِصَيْدِ السَّمَكِ؟ — hal yajibu al-husūlu ʿalā rukhsatin lisaydi as-samaki? — Is it necessary to obtain permission for fishing? — کیا مچھلی کے شکار کے لیے اجازت حاصل کرنا ضروری ہے؟\nلَا، لَيْسَتْ هُنَاكَ حَاجَةٌ لِذَلِكَ. — lā, laysat hunāka hājatun lidhalika. — No, there is no need for that. — نہیں، اس کی ضرورت نہیں ہے۔\nهَلِ الْقَرْيَةُ بَعِيدَةٌ وَأَيْنَ تَقَعُ؟ — hali al-qaryatu baʿīdatun waʾayna taqaʿu? — Is the village far and where is it located? — کیا گاؤں دور ہے اور کہاں واقع ہے؟\nإِنَّهَا هُنَاكَ بِالْقُرْبِ مِنَ الْجَبَلِ. — innahā hunāka bilqurbi mina al-jabali. — It's there, near the mountain. — وہاں پہاڑ کے نزدیک ہے۔\nفِي أَيِّ اتِّجَاهٍ يَجِبُ عَلَيَّ أَنْ أَمْشِيَ؟ — fī ayyi ttijāhin yajibu ʿalayya an amshiya? — In which direction should I walk? — مجھے کس طرف چلنا چاہیے؟\nفِي اتِّجَاهِ الشَّمَالِ / فِي اتِّجَاهِ الْجَنُوبِ. — fī ttijāhi ash-shamāli / fī ttijāhi al-janūbi. — Towards North / towards South. — شمال کی جانب، جنوب کی جانب۔\nهَلْ يُوجَدُ جِسْرٌ عَلَىٰ هَذَا النَّهْرِ؟ — hal yūjadu jisrun ʿalā hadhā an-nahri? — Is there a bridge across the river? — کیا اس نہر پر کوئی پل ہے؟\nعَلَىٰ أَيِّ مَسَافَةٍ تَقَعُ الْقَرْيَةُ الْأَقْرَبُ؟ — ʿalā ayyi masāfatin taqaʿu al-qaryatu al-ʾaqrabu? — How far is the nearest village? — قریب ترین گاؤں کتنی دوری پر واقع ہے؟\nلَقَدْ أَضَعْتُ طَرِيقِي، هَلْ يُمْكِنُكَ أَنْ تَدُلَّنِي عَلَى الطَّرِيقِ الْمُؤَدِّي إِلَى الْقَرْيَةِ؟ — laqad adaʿtu tarīqī, hal yumkinuka an tadullanī ʿalā at-tarīqi al-muʾaddī ilā al-qaryati? — I have lost the way; can you show me that way leading to the village? — میں راستہ بھٹک گیا ہوں، کیا آپ گاؤں جانے والے راستے کی نشاندہی کر سکتے ہیں؟\nكَمْ يَلْزَمُ مِنَ الْوَقْتِ لِلْوُصُولِ؟ — kam yalzamu mina al-waqti lilwusūli? — How long will it take to reach? — پہنچنے میں کتنا وقت لگے گا؟"
     }
    ]
   }
@@ -138815,6 +138840,798 @@
    "gr": "مصدر: اِسْتِحْدَادًا",
    "en": "to sharpen the edge; pubic hair",
    "tr": "لازم و متعدی"
+  },
+  {
+   "fa": "أليفة",
+   "v": "أَلِيفَةٌ",
+   "ro": "alīfatun",
+   "ur": "پالتو",
+   "pos": "صفت",
+   "root": "أ ل ف",
+   "pl": "",
+   "en": "domestic",
+   "tr": ""
+  },
+  {
+   "fa": "داجنة",
+   "v": "دَاجِنَةٌ",
+   "ro": "dājinatun",
+   "ur": "پالتو",
+   "pos": "صفت",
+   "root": "د ج ن",
+   "pl": "",
+   "en": "domestic",
+   "tr": ""
+  },
+  {
+   "fa": "حصول",
+   "v": "حُصُولٌ",
+   "ro": "husūlun",
+   "ur": "حاصل کرنا",
+   "pos": "اسم",
+   "root": "ح ص ل",
+   "pl": "",
+   "en": "obtaining",
+   "tr": ""
+  },
+  {
+   "fa": "رخصة",
+   "v": "رُخْصَةٌ",
+   "ro": "rukhsatun",
+   "ur": "اجازت، لائسنس",
+   "pos": "اسم",
+   "root": "ر خ ص",
+   "pl": "",
+   "en": "permission; licence",
+   "tr": ""
+  },
+  {
+   "fa": "تقع",
+   "v": "تَقَعُ",
+   "ro": "taqaʿu",
+   "ur": "واقع ہے",
+   "pos": "فعل",
+   "root": "و ق ع",
+   "pl": "",
+   "en": "is located",
+   "tr": ""
+  },
+  {
+   "fa": "اتجاه",
+   "v": "اِتِّجَاهٌ",
+   "ro": "ittijāhun",
+   "ur": "سمت، طرف",
+   "pos": "اسم",
+   "root": "و ج ه",
+   "pl": "",
+   "en": "direction",
+   "tr": ""
+  },
+  {
+   "fa": "أمشي",
+   "v": "أَمْشِي",
+   "ro": "amshī",
+   "ur": "میں چلوں",
+   "pos": "فعل",
+   "root": "م ش ي",
+   "pl": "",
+   "en": "I walk",
+   "tr": ""
+  },
+  {
+   "fa": "أضعت",
+   "v": "أَضَعْتُ",
+   "ro": "adaʿtu",
+   "ur": "میں نے کھو دیا، میں بھٹک گیا",
+   "pos": "فعل",
+   "root": "ض ي ع",
+   "pl": "",
+   "en": "I lost",
+   "tr": ""
+  },
+  {
+   "fa": "يجب",
+   "v": "يَجِبُ",
+   "ro": "yajibu",
+   "ur": "چاہیے، ضروری ہے",
+   "pos": "فعل",
+   "root": "و ج ب",
+   "pl": "",
+   "en": "must; should",
+   "tr": ""
+  },
+  {
+   "fa": "قطة",
+   "v": "قِطَّةٌ",
+   "ro": "qittatun",
+   "ur": "بلی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Cat",
+   "tr": ""
+  },
+  {
+   "fa": "كبش",
+   "v": "كَبْشٌ",
+   "ro": "kabshun",
+   "ur": "مینڈھا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Ram",
+   "tr": ""
+  },
+  {
+   "fa": "شاة",
+   "v": "شَاةٌ",
+   "ro": "shātun",
+   "ur": "بکری",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "She-goat",
+   "tr": ""
+  },
+  {
+   "fa": "ماعز",
+   "v": "مَاعِزٌ",
+   "ro": "māʿizun",
+   "ur": "بکرا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "He-goat",
+   "tr": ""
+  },
+  {
+   "fa": "عجل",
+   "v": "عِجْلٌ",
+   "ro": "ʿijlun",
+   "ur": "بچھڑا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Calf",
+   "tr": ""
+  },
+  {
+   "fa": "كلب صيد",
+   "v": "كَلْبُ صَيْدٍ",
+   "ro": "kalbu saydin",
+   "ur": "شکاری کتا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Hound",
+   "tr": ""
+  },
+  {
+   "fa": "كلبة",
+   "v": "كَلْبَةٌ",
+   "ro": "kalbatun",
+   "ur": "کتیا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Bitch",
+   "tr": ""
+  },
+  {
+   "fa": "هريرة",
+   "v": "هُرَيْرَةٌ",
+   "ro": "hurayratun",
+   "ur": "بلی کا بچہ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Kitten",
+   "tr": ""
+  },
+  {
+   "fa": "ببغاء",
+   "v": "بَبْغَاءُ",
+   "ro": "babghāʾu",
+   "ur": "طوطا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Parrot",
+   "tr": ""
+  },
+  {
+   "fa": "طاووس",
+   "v": "طَاوُوسٌ",
+   "ro": "tāwūsun",
+   "ur": "مور",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Peacock",
+   "tr": ""
+  },
+  {
+   "fa": "طاووسة",
+   "v": "طَاوُوسَةٌ",
+   "ro": "tāwūsatun",
+   "ur": "مورنی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Peahen",
+   "tr": ""
+  },
+  {
+   "fa": "حمامة",
+   "v": "حَمَامَةٌ",
+   "ro": "hamāmatun",
+   "ur": "کبوتر (کبوتری)",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Pigeon",
+   "tr": ""
+  },
+  {
+   "fa": "بطيطة",
+   "v": "بُطَيْطَةٌ",
+   "ro": "butaytatun",
+   "ur": "بطخ کا بچہ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Duckling",
+   "tr": ""
+  },
+  {
+   "fa": "سمانى",
+   "v": "سُمَانَىٰ",
+   "ro": "sumānā",
+   "ur": "بٹیر",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Quail",
+   "tr": ""
+  },
+  {
+   "fa": "نملة",
+   "v": "نَمْلَةٌ",
+   "ro": "namlatun",
+   "ur": "چیونٹی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Ant",
+   "tr": ""
+  },
+  {
+   "fa": "بعوضة",
+   "v": "بَعُوضَةٌ",
+   "ro": "baʿūdatun",
+   "ur": "مچھر",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Mosquito",
+   "tr": ""
+  },
+  {
+   "fa": "صرصور",
+   "v": "صُرْصُورٌ",
+   "ro": "sursūrun",
+   "ur": "لال بیگ، کاکروچ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Cockroach",
+   "tr": ""
+  },
+  {
+   "fa": "فراشة",
+   "v": "فَرَاشَةٌ",
+   "ro": "farāshatun",
+   "ur": "تتلی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Butterfly",
+   "tr": ""
+  },
+  {
+   "fa": "دودة القز",
+   "v": "دُودَةُ الْقَزِّ",
+   "ro": "dūdatu al-qazzi",
+   "ur": "ریشم کا کیڑا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Silkworm",
+   "tr": ""
+  },
+  {
+   "fa": "نحل",
+   "v": "نَحْلٌ",
+   "ro": "nahlun",
+   "ur": "شہد کی مکھی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Honey-bee",
+   "tr": ""
+  },
+  {
+   "fa": "زنبور",
+   "v": "زُنْبُورٌ",
+   "ro": "zunbūrun",
+   "ur": "بھڑ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Hornet, Wasp",
+   "tr": ""
+  },
+  {
+   "fa": "أم أربعة وأربعين",
+   "v": "أُمُّ أَرْبَعَةٍ وَأَرْبَعِينَ",
+   "ro": "ummu arbaʿatin waʾarbaʿīna",
+   "ur": "کنکھجورا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Centipede",
+   "tr": ""
+  },
+  {
+   "fa": "أفعى",
+   "v": "أَفْعَىٰ",
+   "ro": "afʿā",
+   "ur": "سانپ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Snake, serpent",
+   "tr": ""
+  },
+  {
+   "fa": "لفة الثعبان",
+   "v": "لَفَّةُ الثُّعْبَانِ",
+   "ro": "laffatu ath-thuʿbāni",
+   "ur": "سانپ کی کنڈلی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Coil of snake",
+   "tr": ""
+  },
+  {
+   "fa": "لسان الأفعى",
+   "v": "لِسَانُ الْأَفْعَىٰ",
+   "ro": "lisānu al-ʾafʿā",
+   "ur": "پھن",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Hood",
+   "tr": ""
+  },
+  {
+   "fa": "سحلية",
+   "v": "سِحْلِيَّةٌ",
+   "ro": "sihliyyatun",
+   "ur": "چھپکلی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Lizard",
+   "tr": ""
+  },
+  {
+   "fa": "عظاءة",
+   "v": "عَظَاءَةٌ",
+   "ro": "ʿazāʾatun",
+   "ur": "چھپکلی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Lizard",
+   "tr": ""
+  },
+  {
+   "fa": "صرار الليل",
+   "v": "صَرَّارُ اللَّيْلِ",
+   "ro": "sarrāru al-layli",
+   "ur": "جھینگر",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Cricket",
+   "tr": ""
+  },
+  {
+   "fa": "خنفساء",
+   "v": "خُنْفَسَاءُ",
+   "ro": "khunfasāʾu",
+   "ur": "بھونرا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Beetle",
+   "tr": ""
+  },
+  {
+   "fa": "يعسوب",
+   "v": "يَعْسُوبٌ",
+   "ro": "yaʿsūbun",
+   "ur": "بھنبھیری",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Dragon fly",
+   "tr": ""
+  },
+  {
+   "fa": "دبور",
+   "v": "دَبُّورٌ",
+   "ro": "dabbūrun",
+   "ur": "تتیا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Wasp",
+   "tr": ""
+  },
+  {
+   "fa": "عثة",
+   "v": "عُثَّةٌ",
+   "ro": "ʿuththatun",
+   "ur": "پروانہ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Moth",
+   "tr": ""
+  },
+  {
+   "fa": "أصلة",
+   "v": "أَصَلَةٌ",
+   "ro": "asalatun",
+   "ur": "اژدھا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Boa",
+   "tr": ""
+  },
+  {
+   "fa": "أفعى كبيرة",
+   "v": "أَفْعَىٰ كَبِيرَةٌ",
+   "ro": "afʿā kabīratun",
+   "ur": "اژدھا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Boa",
+   "tr": ""
+  },
+  {
+   "fa": "سراج الليل",
+   "v": "سِرَاجُ اللَّيْلِ",
+   "ro": "sirāju al-layli",
+   "ur": "جگنو",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Glowworm",
+   "tr": ""
+  },
+  {
+   "fa": "قملة",
+   "v": "قَمْلَةٌ",
+   "ro": "qamlatun",
+   "ur": "جوں",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Lice",
+   "tr": ""
+  },
+  {
+   "fa": "نملة بيضاء",
+   "v": "نَمْلَةٌ بَيْضَاءُ",
+   "ro": "namlatun baydāʾu",
+   "ur": "دیمک",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Termite / white ant",
+   "tr": ""
+  },
+  {
+   "fa": "دودة الحرير",
+   "v": "دُودَةُ الْحَرِيرِ",
+   "ro": "dūdatu al-harīri",
+   "ur": "ریشم کا کیڑا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Silk worm",
+   "tr": ""
+  },
+  {
+   "fa": "بقة",
+   "v": "بَقَّةٌ",
+   "ro": "baqqatun",
+   "ur": "کھٹمل",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Bug",
+   "tr": ""
+  },
+  {
+   "fa": "صؤابة",
+   "v": "صُؤَابَةٌ",
+   "ro": "suʾābatun",
+   "ur": "لیکھ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Nit",
+   "tr": ""
+  },
+  {
+   "fa": "قملة صغيرة",
+   "v": "قَمْلَةٌ صَغِيرَةٌ",
+   "ro": "qamlatun saghīratun",
+   "ur": "لیکھ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Nit",
+   "tr": ""
+  },
+  {
+   "fa": "صل",
+   "v": "صِلٌّ",
+   "ro": "sillun",
+   "ur": "ناگ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Cobra",
+   "tr": ""
+  },
+  {
+   "fa": "أفعى سامة",
+   "v": "أَفْعَىٰ سَامَّةٌ",
+   "ro": "afʿā sāmmatun",
+   "ur": "ناگ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Cobra",
+   "tr": ""
+  },
+  {
+   "fa": "سمكة القرش",
+   "v": "سَمَكَةُ الْقِرْشِ",
+   "ro": "samakatu al-qirshi",
+   "ur": "شارک مچھلی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Shark",
+   "tr": ""
+  },
+  {
+   "fa": "أبو سيف",
+   "v": "أَبُو سَيْفٍ",
+   "ro": "abū sayfin",
+   "ur": "ابوسیف (ایک قسم کی مچھلی)",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Swordfish",
+   "tr": ""
+  },
+  {
+   "fa": "سمك سليمان",
+   "v": "سَمَكُ سُلَيْمَانَ",
+   "ro": "samaku sulaymāna",
+   "ur": "سالمون (ایک قسم کی مچھلی)",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Salmon",
+   "tr": ""
+  },
+  {
+   "fa": "سمكة الرنجة",
+   "v": "سَمَكَةُ الرَّنْجَةِ",
+   "ro": "samakatu ar-ranjati",
+   "ur": "رنگہ، خار ماہی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Herring",
+   "tr": ""
+  },
+  {
+   "fa": "ثعبان السمك",
+   "v": "ثُعْبَانُ السَّمَكِ",
+   "ro": "thuʿbānu as-samaki",
+   "ur": "بام مچھلی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Eel",
+   "tr": ""
+  },
+  {
+   "fa": "قنديل البحر",
+   "v": "قِنْدِيلُ الْبَحْرِ",
+   "ro": "qindīlu al-bahri",
+   "ur": "فالودہ مچھلی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Jelly-fish",
+   "tr": ""
+  },
+  {
+   "fa": "جراد البحر",
+   "v": "جَرَادُ الْبَحْرِ",
+   "ro": "jarādu al-bahri",
+   "ur": "جھینگا مچھلی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Lobster",
+   "tr": ""
+  },
+  {
+   "fa": "محارة",
+   "v": "مَحَارَةٌ",
+   "ro": "mahāratun",
+   "ur": "کستورا مچھلی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Oyster",
+   "tr": ""
+  },
+  {
+   "fa": "سرطان البحر",
+   "v": "سَرَطَانُ الْبَحْرِ",
+   "ro": "saratānu al-bahri",
+   "ur": "قیصانہ مچھلی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Crab",
+   "tr": ""
+  },
+  {
+   "fa": "حوت",
+   "v": "حُوتٌ",
+   "ro": "hūtun",
+   "ur": "فیل ماہی (مچھلی)",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Whale",
+   "tr": ""
+  },
+  {
+   "fa": "ضفدع",
+   "v": "ضِفْدَعٌ",
+   "ro": "difdaʿun",
+   "ur": "مینڈک",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Frog",
+   "tr": ""
+  },
+  {
+   "fa": "بزاقة",
+   "v": "بَزَّاقَةٌ",
+   "ro": "bazzāqatun",
+   "ur": "گھونگھا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Slug",
+   "tr": ""
+  },
+  {
+   "fa": "سلحفاة",
+   "v": "سُلَحْفَاةٌ",
+   "ro": "sulahfātun",
+   "ur": "کچھوا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Tortoise",
+   "tr": ""
+  },
+  {
+   "fa": "سلحفاة بحرية",
+   "v": "سُلَحْفَاةٌ بَحْرِيَّةٌ",
+   "ro": "sulahfātun bahriyyatun",
+   "ur": "سبز کچھوا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Turtle",
+   "tr": ""
+  },
+  {
+   "fa": "قوقعة",
+   "v": "قَوْقَعَةٌ",
+   "ro": "qawqaʿatun",
+   "ur": "کچھوے کا خول",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Shell",
+   "tr": ""
+  },
+  {
+   "fa": "مالك الحزين",
+   "v": "مَالِكُ الْحَزِينِ",
+   "ro": "māliku al-hazīni",
+   "ur": "بگلا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Heron",
+   "tr": ""
+  },
+  {
+   "fa": "بجعة",
+   "v": "بَجَعَةٌ",
+   "ro": "bajaʿatun",
+   "ur": "راج ہنس",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Swan",
+   "tr": ""
+  },
+  {
+   "fa": "نورس",
+   "v": "نَوْرَسٌ",
+   "ro": "nawrasun",
+   "ur": "مرغابی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Sea gull",
+   "tr": ""
+  },
+  {
+   "fa": "وزة",
+   "v": "وَزَّةٌ",
+   "ro": "wazzatun",
+   "ur": "ہنس",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Goose",
+   "tr": ""
+  },
+  {
+   "fa": "فرس الماء",
+   "v": "فَرَسُ الْمَاءِ",
+   "ro": "farasu al-māʾi",
+   "ur": "دریائی گھوڑا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Hippopotamus",
+   "tr": ""
   }
  ],
  "sentences": [
