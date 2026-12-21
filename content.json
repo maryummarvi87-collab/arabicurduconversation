@@ -1,6 +1,6 @@
 {
- "version": 358,
- "updated": "2026-12-20",
+ "version": 359,
+ "updated": "2026-12-21",
  "lessons": [
   {
    "title": "الْفِهْرِس — فہرست",
@@ -1800,6 +1800,31 @@
      "title": "الْمُلَاكَمَةُ — باکسنگ",
      "subtitle": "عربی انگلش اردو بول چال — ایک سو پانچواں سبق",
      "body": "الْمُلَاكَمَةُ — al-mulākamatu — Boxing — باکسنگ\n\nمُلَاكِمٌ — mulākimun — Boxer — باکسر (مکے باز)\nمُصَارَعَةٌ — musāraʿatun — Wrestling — کشتی\nمُصَارِعٌ — musāriʿun — Wrestler — پہلوان\nحَلْبَةٌ — halbatun — Ring — اکھاڑا\nالْجُودُو — al-jūdū — Judo — جوڈو (جاپانی کشتی)\nبِزَّةُ الْجُودُو — bizzatu al-jūdū — Judo suit — جوڈو کا لباس"
+    },
+    {
+     "title": "الصَّيْدُ — شکار",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو چھٹا سبق",
+     "body": "الصَّيْدُ — as-saydu — Fishing — شکار\n\nصَيْدُ السَّمَكِ — saydu as-samaki — Fishing — مچھلی کا شکار\nصَيَّادٌ — sayyādun — Fisherman — شکاری\nصِنَّارَةُ الصَّيْدِ — sinnāratu as-saydi — Rod — مچھلی پکڑنے کا کانٹا\nطُعْمٌ — tuʿmun — Bait — چارہ"
+    },
+    {
+     "title": "التَّصْوِيرُ — فوٹوگرافی",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو ساتواں سبق",
+     "body": "التَّصْوِيرُ — at-taswīru — Photography — فوٹوگرافی\n\nصُورَةٌ — sūratun — Photograph — فوٹو\nصُورَةٌ سَلْبِيَّةٌ — sūratun salbiyyatun — Negative — نیگیٹو\nآلَةُ تَصْوِيرٍ (كَامِيرَا) — ālatu taswīrin (kāmīrā) — Camera — کیمرا\nلَفَّةُ فِلْمٍ — laffatu filmin — Roll of film — فلم کا رول\nعَدَسَةٌ — ʿadasatun — Lens — لینز (عدسہ)"
+    },
+    {
+     "title": "حَدِيقَةُ الْحَيَوَانِ — چڑیا گھر",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو آٹھواں سبق",
+     "body": "حَدِيقَةُ الْحَيَوَانِ — hadīqatu al-hayawāni — The Zoo — چڑیا گھر\n\nهَلْ تُحِبُّ أَنْ تَذْهَبَ مَعِي إِلَى حَدِيقَةِ الْحَيَوَانِ؟ — hal tuhibbu an tadhhaba maʿī ilā hadīqati al-hayawāni? — Would you like to go with me to the zoo? — کیا آپ میرے ساتھ چڑیا گھر جانا پسند کریں گے؟\nلَا، شُكْرًا. فَقَدْ زُرْتُهَا مِنْ قَبْلُ. — lā, shukran. faqad zurtuhā min qablu. — No, thanks, I have already visited it. — نہیں، شکریہ، میں پہلے ہی جا چکا ہوں۔\nمَاذَا رَأَيْتَ فِيهَا؟ — mādhā raʾayta fīhā? — What did you see there? — آپ نے اس میں کیا دیکھا؟\nرَأَيْتُ كَثِيرًا مِنَ الْحَيَوَانَاتِ، وَالطُّيُورِ، وَالْأَسْمَاكِ، وَالزَّوَاحِفِ، وَالْحَشَرَاتِ. — raʾaytu kathīran mina al-hayawānāti, wālttuyūri, wālʾasmāki, wālzzawāhifi, wālhasharāti. — I saw many animals, birds, fish, reptiles and insects. — میں نے بہت سے جانور، پرندے، مچھلیاں، رینگنے والے جانور اور کیڑے مکوڑے دیکھے۔\nوَمَاذَا أَعْجَبَكَ فِيهَا؟ — wamādhā aʿjabaka fīhā? — What did you like there? — اس میں آپ کو کیا اچھا لگا؟\nأَعْجَبَتْنِي الْقُرُودُ بِقَفَزَاتِهَا الْمُسَلِّيَةِ، كَمَا أَعْجَبَتْنِي الطُّيُورُ بِأَلْوَانِهَا الْجَمِيلَةِ، وَالْأَسَدُ وَالنَّمِرُ وَالْغَزَالُ. — aʿjabatnī al-qurūdu biqafazātihā al-musalliyati, kamā aʿjabatnī at-tuyūru biʾalwānihā al-jamīlati, wālʾasadu wālnnamiru wālghazālu. — I liked the monkeys with their amusing jumps, as I liked birds with their beautiful colours, the lion, the tiger and the gazelle."
+    },
+    {
+     "title": "حَيَوَانَاتٌ بَرِّيَّةٌ — جنگلی جانور",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو نواں سبق",
+     "body": "حَيَوَانَاتٌ بَرِّيَّةٌ — hayawānātun barriyyatun — Wild Animals — جنگلی جانور\n\nأَسَدٌ — asadun — Lion — ببر شیر\nلَبُؤَةٌ — labuʾatun — Lioness — ببر شیرنی\nنَمِرٌ — namirun — Panther, tiger — چیتا، شیر\nنَمِرَةٌ — namiratun — Tigress — مادہ چیتا، شیرنی\nذِئْبٌ — dhiʾbun — Wolf — بھیڑیا\nفَهْدٌ — fahdun — Leopard — تیندوا، چیتا\nدُبٌّ — dubbun — Bear — ریچھ\nفِيلٌ — fīlun — Elephant — ہاتھی\nكَرْكَدَّنٌ — karkaddanun — Rhinoceros — گینڈا\nعَلْهَبٌ — ʿalhabun — Stag — بارہ سنگھا\nغَزَالٌ — ghazālun — Deer / gazelle — ہرن\nثَعْلَبٌ — thaʿlabun — Fox — لومڑی\nقِرْدٌ — qirdun — Monkey — بندر\nقِرْدَةٌ — qirdatun — Monkey (female) — بندریا\nزَرَافَةٌ — zarāfatun — Giraffe — زرافہ\nنَسْنَاسٌ — nasnāsun — Guenon — لنگور\nنِمْسٌ - اِبْنُ عِرْسٍ — nimsun - ibnu ʿirsin — Mongoose — نیولا\nحِرْبَاءُ — hirbāʾu — Chameleon — گرگٹ\nقُنْفُذٌ — qunfudhun — Hedgehog — سیہی (جنگلی چوہا)\nبَعَامٌ (شِيمْبَانْزِي) — baʿāmun (shīmbānzī) — Chimpanzee — بن مانس\nأَيِّلُ الْمِسْكِ — ayyilu al-miski — Musk deer — مشک والا ہرن\nخُلْدٌ — khuldun — Mole — چھچھوندر\nاِبْنُ آوَى — ibnu āwā — Jackal — گیدڑ\nرَنَّةٌ — rannatun — Reindeer — قطبی ہرن\nفَأْرٌ — faʾrun — Mouse — چوہا\nسِنْجَابٌ — sinjābun — Squirrel — گلہری\nجُرَذٌ — juradhun — Rat — بڑا چوہا\nحِمَارٌ وَحْشِيٌّ مُخَطَّطٌ — himārun wahshiyyun mukhattatun — Zebra — زیبرا\nظَبْيٌ — zabyun — Buck, deer — آہو\nكَنْغَرُو — kangharū — Kangaroo — کنگرو"
+    },
+    {
+     "title": "طُيُورٌ بَرِّيَّةٌ — جنگلی پرندے",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو دسواں سبق",
+     "body": "طُيُورٌ بَرِّيَّةٌ — tuyūrun barriyyatun — Wild Birds — جنگلی پرندے\n\nنَسْرٌ — nasrun — Vulture — گدھ\nصَقْرٌ — saqrun — Hawk, falcon — شکرا\nعَنْدَلِيبٌ — ʿandalībun — Nightingale — بلبل\nحِدَأَةٌ — hidaʾatun — Kite — چیل\nعُقَابٌ — ʿuqābun — Eagle — شاہین\nنَعَامَةٌ — naʿāmatun — Ostrich — شتر مرغ\nبُومَةٌ — būmatun — Owl — اُلّو\nبَطَّةٌ — battatun — Duck — بطخ\nهُدْهُدٌ — hudhudun — Hoopoe — ہدہد\nحَجَلٌ — hajalun — Partridge — چکور\nخُفَّاشٌ — khuffāshun — Bat — چمگادڑ\nسُسُنٌ — susunun — Cuckoo — کوئل\nلَبَاعَةٌ — labāʿatun — Eagle — عقاب\nيَمَامَةٌ — yamāmatun — Dove, pigeon — فاختہ\nغُرَابٌ — ghurābun — Crow — کوا\nعُصْفُورٌ — ʿusfūrun — Sparrow — چڑیا، گوریا\nسُنُونُو — sunūnū — Swallow — ابابیل\nطَائِرُ الْكَنَارِي — tāʾiru al-kanārī — Canary — بلبل زرد\nحَبَّاكٌ — habbākun — Weaver bird — بیا"
     }
    ]
   }
@@ -137074,6 +137099,655 @@
    "root": "",
    "pl": "",
    "en": "Judo suit",
+   "tr": ""
+  },
+  {
+   "fa": "حديقة الحيوان",
+   "v": "حَدِيقَةُ الْحَيَوَانِ",
+   "ro": "hadīqatu al-hayawāni",
+   "ur": "چڑیا گھر",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "zoo",
+   "tr": ""
+  },
+  {
+   "fa": "حيوانات",
+   "v": "حَيَوَانَاتٌ",
+   "ro": "hayawānātun",
+   "ur": "جانور",
+   "pos": "اسم",
+   "root": "ح ي ي",
+   "pl": "",
+   "en": "animals",
+   "tr": ""
+  },
+  {
+   "fa": "طيور",
+   "v": "طُيُورٌ",
+   "ro": "tuyūrun",
+   "ur": "پرندے",
+   "pos": "اسم",
+   "root": "ط ي ر",
+   "pl": "",
+   "en": "birds",
+   "tr": ""
+  },
+  {
+   "fa": "زواحف",
+   "v": "زَوَاحِفُ",
+   "ro": "zawāhifu",
+   "ur": "رینگنے والے جانور",
+   "pos": "اسم",
+   "root": "ز ح ف",
+   "pl": "",
+   "en": "reptiles",
+   "tr": ""
+  },
+  {
+   "fa": "قرود",
+   "v": "قُرُودٌ",
+   "ro": "qurūdun",
+   "ur": "بندر",
+   "pos": "اسم",
+   "root": "ق ر د",
+   "pl": "",
+   "en": "monkeys",
+   "tr": ""
+  },
+  {
+   "fa": "قفزات",
+   "v": "قَفَزَاتٌ",
+   "ro": "qafazātun",
+   "ur": "چھلانگیں",
+   "pos": "اسم",
+   "root": "ق ف ز",
+   "pl": "",
+   "en": "jumps",
+   "tr": ""
+  },
+  {
+   "fa": "مسلية",
+   "v": "مُسَلِّيَةٌ",
+   "ro": "musalliyatun",
+   "ur": "دل بہلانے والی، مزے دار",
+   "pos": "صفت",
+   "root": "س ل و",
+   "pl": "",
+   "en": "amusing",
+   "tr": ""
+  },
+  {
+   "fa": "برية",
+   "v": "بَرِّيَّةٌ",
+   "ro": "barriyyatun",
+   "ur": "جنگلی",
+   "pos": "صفت",
+   "root": "ب ر ر",
+   "pl": "",
+   "en": "wild",
+   "tr": ""
+  },
+  {
+   "fa": "زرت",
+   "v": "زُرْتُ",
+   "ro": "zurtu",
+   "ur": "میں گیا، میں نے زیارت کی",
+   "pos": "فعل",
+   "root": "ز و ر",
+   "pl": "",
+   "en": "I visited",
+   "tr": ""
+  },
+  {
+   "fa": "صيد السمك",
+   "v": "صَيْدُ السَّمَكِ",
+   "ro": "saydu as-samaki",
+   "ur": "مچھلی کا شکار",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Fishing",
+   "tr": ""
+  },
+  {
+   "fa": "صنارة الصيد",
+   "v": "صِنَّارَةُ الصَّيْدِ",
+   "ro": "sinnāratu as-saydi",
+   "ur": "مچھلی پکڑنے کا کانٹا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Rod",
+   "tr": ""
+  },
+  {
+   "fa": "طعم",
+   "v": "طُعْمٌ",
+   "ro": "tuʿmun",
+   "ur": "چارہ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Bait",
+   "tr": ""
+  },
+  {
+   "fa": "صورة سلبية",
+   "v": "صُورَةٌ سَلْبِيَّةٌ",
+   "ro": "sūratun salbiyyatun",
+   "ur": "نیگیٹو",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Negative",
+   "tr": ""
+  },
+  {
+   "fa": "آلة تصوير",
+   "v": "آلَةُ تَصْوِيرٍ",
+   "ro": "ālatu taswīrin",
+   "ur": "کیمرا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Camera",
+   "tr": ""
+  },
+  {
+   "fa": "لفة فلم",
+   "v": "لَفَّةُ فِلْمٍ",
+   "ro": "laffatu filmin",
+   "ur": "فلم کا رول",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Roll of film",
+   "tr": ""
+  },
+  {
+   "fa": "عدسة",
+   "v": "عَدَسَةٌ",
+   "ro": "ʿadasatun",
+   "ur": "لینز (عدسہ)",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Lens",
+   "tr": ""
+  },
+  {
+   "fa": "لبؤة",
+   "v": "لَبُؤَةٌ",
+   "ro": "labuʾatun",
+   "ur": "ببر شیرنی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Lioness",
+   "tr": ""
+  },
+  {
+   "fa": "نمر",
+   "v": "نَمِرٌ",
+   "ro": "namirun",
+   "ur": "چیتا، شیر",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Panther, tiger",
+   "tr": ""
+  },
+  {
+   "fa": "نمرة",
+   "v": "نَمِرَةٌ",
+   "ro": "namiratun",
+   "ur": "مادہ چیتا، شیرنی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Tigress",
+   "tr": ""
+  },
+  {
+   "fa": "فهد",
+   "v": "فَهْدٌ",
+   "ro": "fahdun",
+   "ur": "تیندوا، چیتا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Leopard",
+   "tr": ""
+  },
+  {
+   "fa": "دب",
+   "v": "دُبٌّ",
+   "ro": "dubbun",
+   "ur": "ریچھ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Bear",
+   "tr": ""
+  },
+  {
+   "fa": "فيل",
+   "v": "فِيلٌ",
+   "ro": "fīlun",
+   "ur": "ہاتھی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Elephant",
+   "tr": ""
+  },
+  {
+   "fa": "كركدن",
+   "v": "كَرْكَدَّنٌ",
+   "ro": "karkaddanun",
+   "ur": "گینڈا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Rhinoceros",
+   "tr": ""
+  },
+  {
+   "fa": "علهب",
+   "v": "عَلْهَبٌ",
+   "ro": "ʿalhabun",
+   "ur": "بارہ سنگھا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Stag",
+   "tr": ""
+  },
+  {
+   "fa": "غزال",
+   "v": "غَزَالٌ",
+   "ro": "ghazālun",
+   "ur": "ہرن",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Deer / gazelle",
+   "tr": ""
+  },
+  {
+   "fa": "قرد",
+   "v": "قِرْدٌ",
+   "ro": "qirdun",
+   "ur": "بندر",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Monkey",
+   "tr": ""
+  },
+  {
+   "fa": "قردة",
+   "v": "قِرْدَةٌ",
+   "ro": "qirdatun",
+   "ur": "بندریا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Monkey (female)",
+   "tr": ""
+  },
+  {
+   "fa": "زرافة",
+   "v": "زَرَافَةٌ",
+   "ro": "zarāfatun",
+   "ur": "زرافہ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Giraffe",
+   "tr": ""
+  },
+  {
+   "fa": "نسناس",
+   "v": "نَسْنَاسٌ",
+   "ro": "nasnāsun",
+   "ur": "لنگور",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Guenon",
+   "tr": ""
+  },
+  {
+   "fa": "نمس",
+   "v": "نِمْسٌ",
+   "ro": "nimsun",
+   "ur": "نیولا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Mongoose",
+   "tr": ""
+  },
+  {
+   "fa": "ابن عرس",
+   "v": "اِبْنُ عِرْسٍ",
+   "ro": "ibnu ʿirsin",
+   "ur": "نیولا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Mongoose",
+   "tr": ""
+  },
+  {
+   "fa": "حرباء",
+   "v": "حِرْبَاءُ",
+   "ro": "hirbāʾu",
+   "ur": "گرگٹ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Chameleon",
+   "tr": ""
+  },
+  {
+   "fa": "قنفذ",
+   "v": "قُنْفُذٌ",
+   "ro": "qunfudhun",
+   "ur": "سیہی (جنگلی چوہا)",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Hedgehog",
+   "tr": ""
+  },
+  {
+   "fa": "بعام",
+   "v": "بَعَامٌ",
+   "ro": "baʿāmun",
+   "ur": "بن مانس",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Chimpanzee",
+   "tr": ""
+  },
+  {
+   "fa": "أيل المسك",
+   "v": "أَيِّلُ الْمِسْكِ",
+   "ro": "ayyilu al-miski",
+   "ur": "مشک والا ہرن",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Musk deer",
+   "tr": ""
+  },
+  {
+   "fa": "خلد",
+   "v": "خُلْدٌ",
+   "ro": "khuldun",
+   "ur": "چھچھوندر",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Mole",
+   "tr": ""
+  },
+  {
+   "fa": "ابن آوى",
+   "v": "اِبْنُ آوَى",
+   "ro": "ibnu āwā",
+   "ur": "گیدڑ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Jackal",
+   "tr": ""
+  },
+  {
+   "fa": "رنة",
+   "v": "رَنَّةٌ",
+   "ro": "rannatun",
+   "ur": "قطبی ہرن",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Reindeer",
+   "tr": ""
+  },
+  {
+   "fa": "فأر",
+   "v": "فَأْرٌ",
+   "ro": "faʾrun",
+   "ur": "چوہا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Mouse",
+   "tr": ""
+  },
+  {
+   "fa": "سنجاب",
+   "v": "سِنْجَابٌ",
+   "ro": "sinjābun",
+   "ur": "گلہری",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Squirrel",
+   "tr": ""
+  },
+  {
+   "fa": "حمار وحشي مخطط",
+   "v": "حِمَارٌ وَحْشِيٌّ مُخَطَّطٌ",
+   "ro": "himārun wahshiyyun mukhattatun",
+   "ur": "زیبرا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Zebra",
+   "tr": ""
+  },
+  {
+   "fa": "ظبي",
+   "v": "ظَبْيٌ",
+   "ro": "zabyun",
+   "ur": "آہو",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Buck, deer",
+   "tr": ""
+  },
+  {
+   "fa": "كنغرو",
+   "v": "كَنْغَرُو",
+   "ro": "kangharū",
+   "ur": "کنگرو",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Kangaroo",
+   "tr": ""
+  },
+  {
+   "fa": "نسر",
+   "v": "نَسْرٌ",
+   "ro": "nasrun",
+   "ur": "گدھ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Vulture",
+   "tr": ""
+  },
+  {
+   "fa": "صقر",
+   "v": "صَقْرٌ",
+   "ro": "saqrun",
+   "ur": "شکرا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Hawk, falcon",
+   "tr": ""
+  },
+  {
+   "fa": "عندليب",
+   "v": "عَنْدَلِيبٌ",
+   "ro": "ʿandalībun",
+   "ur": "بلبل",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Nightingale",
+   "tr": ""
+  },
+  {
+   "fa": "حدأة",
+   "v": "حِدَأَةٌ",
+   "ro": "hidaʾatun",
+   "ur": "چیل",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Kite",
+   "tr": ""
+  },
+  {
+   "fa": "نعامة",
+   "v": "نَعَامَةٌ",
+   "ro": "naʿāmatun",
+   "ur": "شتر مرغ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Ostrich",
+   "tr": ""
+  },
+  {
+   "fa": "بومة",
+   "v": "بُومَةٌ",
+   "ro": "būmatun",
+   "ur": "اُلّو",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Owl",
+   "tr": ""
+  },
+  {
+   "fa": "هدهد",
+   "v": "هُدْهُدٌ",
+   "ro": "hudhudun",
+   "ur": "ہدہد",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Hoopoe",
+   "tr": ""
+  },
+  {
+   "fa": "حجل",
+   "v": "حَجَلٌ",
+   "ro": "hajalun",
+   "ur": "چکور",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Partridge",
+   "tr": ""
+  },
+  {
+   "fa": "خفاش",
+   "v": "خُفَّاشٌ",
+   "ro": "khuffāshun",
+   "ur": "چمگادڑ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Bat",
+   "tr": ""
+  },
+  {
+   "fa": "سسن",
+   "v": "سُسُنٌ",
+   "ro": "susunun",
+   "ur": "کوئل",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Cuckoo",
+   "tr": ""
+  },
+  {
+   "fa": "لباعة",
+   "v": "لَبَاعَةٌ",
+   "ro": "labāʿatun",
+   "ur": "عقاب",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Eagle",
+   "tr": ""
+  },
+  {
+   "fa": "يمامة",
+   "v": "يَمَامَةٌ",
+   "ro": "yamāmatun",
+   "ur": "فاختہ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Dove, pigeon",
+   "tr": ""
+  },
+  {
+   "fa": "غراب",
+   "v": "غُرَابٌ",
+   "ro": "ghurābun",
+   "ur": "کوا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Crow",
+   "tr": ""
+  },
+  {
+   "fa": "سنونو",
+   "v": "سُنُونُو",
+   "ro": "sunūnū",
+   "ur": "ابابیل",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Swallow",
+   "tr": ""
+  },
+  {
+   "fa": "طائر الكناري",
+   "v": "طَائِرُ الْكَنَارِي",
+   "ro": "tāʾiru al-kanārī",
+   "ur": "بلبل زرد",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Canary",
+   "tr": ""
+  },
+  {
+   "fa": "حباك",
+   "v": "حَبَّاكٌ",
+   "ro": "habbākun",
+   "ur": "بیا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Weaver bird",
    "tr": ""
   }
  ],
