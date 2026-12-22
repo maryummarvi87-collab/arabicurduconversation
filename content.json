@@ -1,5 +1,5 @@
 {
- "version": 374,
+ "version": 375,
  "updated": "2026-12-22",
  "lessons": [
   {
@@ -1925,6 +1925,31 @@
      "title": "النَّارُ وَمَوَارِدُ الطَّاقَةِ — آگ اور توانائی کے ذرائع",
      "subtitle": "عربی انگلش اردو بول چال — ایک سو بیسواں سبق",
      "body": "النَّارُ وَمَوَارِدُ الطَّاقَةِ — an-nāru wamawāridu at-tāqati — Fire and Energy Sources — آگ اور توانائی کے ذرائع\n\nوَقُودٌ — waqūdun — Fuel — ایندھن\nحَطَبٌ — hatabun — Firewood — جلانے کی لکڑی\nحُزْمَةُ حَطَبٍ — huzmatu hatabin — Bundle of Firewood — لکڑیوں کا گٹھا\nعُودُ ثِقَابٍ — ʿūdu thiqābin — Matchstick — دیا سلائی\nفَحْمُ حَطَبٍ — fahmu hatabin — Charcoal — چارکول\nفَحْمٌ حَجَرِيٌّ — fahmun hajariyyun — Coal — کوئلہ\nالْكِيرُوسِينُ — al-kīrūsīnu — Kerosene — مٹی کا تیل\nبِتْرُولٌ — bitrūlun — Petrol — پٹرول\nبَنْزِينٌ — banzīnun — Benzine — بینزین\nغَازٌ — ghāzun — Gas — گیس\nشَرَارَةٌ — sharāratun — Spark — چنگاری\nدُخَانٌ — dukhānun — Smoke — دھواں\nرَمَادٌ — ramādun — Ash — راکھ\nإِشْعَالُ النَّارِ — ishʿālu an-nāri — Ignition — آگ جلانا، لگانا\nإِطْفَاءُ النَّارِ — itfāʾu an-nāri — Extinguishing — آگ بجھانا"
+    },
+    {
+     "title": "الْمَعَادِنُ — معدنیات",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو اکیسواں سبق",
+     "body": "الْمَعَادِنُ — al-maʿādinu — The Minerals — معدنیات\n\nالْمِيكَةُ — al-mīkatu — Mica — ابرق\nالزِّئْبَقُ — az-ziʾbaqu — Mercury — پارا\nالنُّحَاسُ — an-nuhāsu — Copper — تانبا\nالنُّحَاسُ الْأَصْفَرُ — an-nuhāsu al-ʾasfaru — Brass — پیتل\nالْقَصْدِيرُ — al-qasdīru — Tin — رانگ\nالزِّنْكُ — az-zinku — Zinc — جست\nالْفِضَّةُ — al-fiddatu — Silver — چاندی\nالذَّهَبُ — adh-dhahabu — Gold — سونا\nالْحَدِيدُ — al-hadīdu — Iron — لوہا\nزَرْنِيخٌ — zarnīkhun — Arsenic — زہر، سنکھیا\nكُحْلٌ: إِثْمِدٌ — kuhlun: ithmidun — Antimony — سرمہ\nالْمَسْكُوفِيطُ — al-maskūfītu — Muscovite — سفید ابرق\nالطَّفْلُ الصَّفْحِيُّ — at-taflu as-safhiyyu — Shale — سلیٹی پتھر\nرَصَاصٌ — rasāsun — Lead — سیسہ\nرَصَاصٌ أَبْيَضُ — rasāsun abyadu — White lead — سفید سیسہ\nالْحَجَرُ الصَّابُونِيُّ — al-hajaru as-sābūniyyu — Soap Stone — سیل کھڑی\nالْعَقِيقُ الْأَحْمَرُ — al-ʿaqīqu al-ʾahmaru — Cornelian — عقیق\nالْفَحْمُ — al-fahmu — Coal — کوئلہ\nطَبْشُورَةٌ — tabshūratun — Chalk — چاک، کھریا\nكِبْرِيتٌ — kibrītun — Sulphur — گندھک\nالْمَغْرَةُ الْحَمْرَاءُ — al-maghratu al-hamrāʾu — Red ochre — گیرو\nتُرَابُ الْقَصَّارِ — turābu al-qassāri — Fuller's earth — ملتانی مٹی\nالْبِتْرُولُ — al-bitrūlu — Petrol — پٹرول\nالزَّاجُ الْأَزْرَقُ — az-zāju al-ʾazraqu — Blue vitriol — نیلا تھوتھا\nالرَّهَجُ الْأَصْفَرُ — ar-rahaju al-ʾasfaru — Orpiment — ہڑتال\nمِحَكُّ الذَّهَبِ — mihakku adh-dhahabi — Touchstone — کسوٹی"
+    },
+    {
+     "title": "أَحْجَارٌ كَرِيمَةٌ — قیمتی پتھر",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو بائیسواں سبق",
+     "body": "أَحْجَارٌ كَرِيمَةٌ — ahjārun karīmatun — Precious Stones — قیمتی پتھر\n\nمَاسٌ - أَلْمَاسٌ — māsun - almāsun — Diamond — ہیرا\nلُؤْلُؤٌ — luʾluʾun — Pearl — موتی\nزُمُرُّدٌ — zumurrudun — Emerald — زمرد\nيَاقُوتٌ — yāqūtun — Corundum — یاقوت\nيَاقُوتٌ أَحْمَرُ — yāqūtun ahmaru — Ruby — روبی، لعل\nبِلَّوْرٌ — billawrun — Crystal — بلور\nزُجَاجٌ — zujājun — Glass — شیشہ\nرُخَامٌ — rukhāmun — Marble — سنگ مرمر"
+    },
+    {
+     "title": "الْجَوُّ وَتَقَلُّبَاتُهُ — موسم اور اس کی تبدیلیاں",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو تئیسواں سبق",
+     "body": "الْجَوُّ وَتَقَلُّبَاتُهُ — al-jawwu wataqallubātuhu — Weather and Its Changes — موسم اور اس کی تبدیلیاں\n\nاُنْظُرْ كَيْفَ تَغَيَّرَ الْجَوُّ بِسُرْعَةٍ — unzur kayfa taghayyara al-jawwu bisurʿatin — See, how quickly the weather has changed. — دیکھو موسم کتنی تیزی سے بدل گیا۔\nنَعَمْ: كَانَتِ الشَّمْسُ مُشْرِقَةً مُنْذُ لَحْظَةٍ — naʿam: kānati ash-shamsu mushriqatan mundhu lahzatin — Yes, the sun was shining a little while ago. — ہاں، تھوڑی دیر پہلے تو سورج چمک رہا تھا۔\nوَالْآنَ ظَهَرَتِ السُّحُبُ السَّوْدَاءُ فِي السَّمَاءِ — wālāna zaharati as-suhubu as-sawdāʾu fī as-samāʾi — Now, the dark clouds have appeared in the sky. — اور اب آسمان میں کالے بادل چھا گئے۔\nبَدَأَ الرَّعْدُ وَالْبَرْقُ — badaʾa ar-raʿdu wālbarqu — Thunder and lightning have started. — (بادلوں کی) گرج چمک شروع ہو گئی۔\nهٰذِهِ عَلَامَةُ الْمَطَرِ — hādhihi ʿalāmatu al-matari — This is a sign of rain. — یہ بارش کی علامت ہے۔\nكَيْفَ يَكُونُ الْجَوُّ فِي بِلَادِكُمْ؟ — kayfa yakūnu al-jawwu fī bilādikum? — How is the weather in your country? — آپ کے ملک میں موسم کیسا ہوتا ہے؟\nالْجَوُّ يَكُونُ عِنْدَنَا بَارِدًا فِي الشِّتَاءِ وَحَارًّا فِي الصَّيْفِ — al-jawwu yakūnu ʿindanā bāridan fī ash-shitāʾi wahārran fī as-sayfi — The weather in our country is cold in winter and hot in summer. — ہمارے یہاں سردی میں موسم ٹھنڈا ہوتا ہے اور گرمی میں گرم۔\nوَمَاذَا عَنِ الرَّبِيعِ وَالْخَرِيفِ؟ — wamādhā ʿani ar-rabīʿi wālkharīfi? — What about spring and autumn? — موسم بہار اور خزاں میں کیسا رہتا ہے؟\nيَكُونُ الْجَوُّ جَمِيلًا فِي الرَّبِيعِ وَلٰكِنْ فِي الْخَرِيفِ تَهُبُّ رِيَاحٌ شَدِيدَةٌ — yakūnu al-jawwu jamīlan fī ar-rabīʿi walākin fī al-kharīfi tahubbu riyāhun shadīdatun — The weather is nice in spring but in autumn, strong winds blow. — موسم بہار خوش گوار ہوتا ہے لیکن موسم خزاں میں ہوائیں بہت چلتی ہیں۔\nوَمَاذَا عَنِ الْجَوِّ عِنْدَكُمْ يَا أَحْمَدُ؟ — wamādhā ʿani al-jawwi ʿindakum yā ahmadu? — And what about the weather in your country, Ahmad? — اور احمد آپ کے یہاں موسم کیسا ہوتا ہے؟\nيَتَسَاقَطُ الثَّلْجُ فِي الشِّتَاءِ وَيَكُونُ الْبَرْدُ قَارِسًا — yatasāqatu ath-thalju fī ash-shitāʾi wayakūnu al-bardu qārisan — Snow falls in winter and the cold is severe. — سرما میں برف گرتی ہے اور شدید سردی ہوتی ہے۔\nوَمَاذَا عَنِ الصَّيْفِ؟ — wamādhā ʿani as-sayfi? — What about summer? — اور گرما میں کیسا رہتا ہے؟\nالصَّيْفُ عِنْدَنَا أَجْمَلُ فُصُولِ السَّنَةِ وَهُوَ مِثْلُ الرَّبِيعِ عِنْدَكُمْ — as-sayfu ʿindanā ajmalu fusūli as-sanati wahuwa mithlu ar-rabīʿi ʿindakum — Summer is the best season of the year and it is like spring in your country. — گرمی کا موسم ہمارے یہاں سال کا سب سے خوشگوار موسم ہے اور آپ کے یہاں موسم بہار کی طرح ہوتا ہے۔\nأَيُّ فَصْلٍ أَحَبُّ إِلَيْكَ؟ — ayyu faslin ahabbu ilayka? — Which season do you like most? — آپ کے نزدیک سب سے پسندیدہ موسم کون سا ہے؟\nالرَّبِيعُ أَبْهَجُ الْفُصُولِ — ar-rabīʿu abhaju al-fusūli — The spring is the most beautiful season. — موسم بہار سب سے خوب صورت موسم ہے۔\nأَنَا لَا أُحِبُّ الصَّيْفَ مُطْلَقًا — anā lā uhibbu as-sayfa mutlaqan — I don't like the summer at all. — مجھے گرمی بالکل پسند نہیں ہے۔\nأَمَّا بِالنِّسْبَةِ إِلَيَّ فَإِنِّي أُفَضِّلُ الصَّيْفَ عَلَى الشِّتَاءِ — ammā bilnnisbati ilayya faʾinnī ufaddilu as-sayfa ʿalā ash-shitāʾi — As far as I am concerned, I prefer summer to winter. — جہاں تک میرا تعلق ہے تو میں گرمی کو سردی پر ترجیح دیتا ہوں۔\nالْأَيَّامُ تَكُونُ جَمِيلَةً فِي الشِّتَاءِ وَلٰكِنْ فِي الصَّيْفِ يُمْكِنُكَ أَنْ تَسْتَمْتِعَ بِنُزْهَاتٍ لَطِيفَةٍ فِي الْمَسَاءِ — al-ʾayyāmu takūnu jamīlatan fī ash-shitāʾi walākin fī as-sayfi yumkinuka an tastamtiʿa binuzhātin latīfatin fī al-masāʾi — In winter the days are pleasant, but in summer you can enjoy light walks in the evening. — سردی کے دن خوش گوار ہوتے ہیں لیکن گرمی میں آپ شام کے وقت خوش گوار تفریحات سے لطف اندوز ہو سکتے ہیں۔\nكَيْفَ الطَّقْسُ الْآنَ؟ — kayfa at-taqsu al-āna? — How is the weather now? — اس وقت موسم کیسا ہے؟\nكَأَنَّهُ يَوْمٌ مِنْ أَيَّامِ الرَّبِيعِ — kaʾannahu yawmun min ayyāmi ar-rabīʿi — It looks like a day of spring. — یہ تو لگتا ہے کہ موسم بہار کا کوئی دن ہے۔\nالسَّمَاءُ مُلَبَّدَةٌ بِالْغُيُومِ — as-samāʾu mulabbadatun bilghuyūmi — The sky is overcast (cloudy). — آسمان پر بادل چھائے ہوئے ہیں۔\nأَخْشَى أَنْ تُمْطِرَ السَّمَاءُ — akhshā an tumtira as-samāʾu — I am afraid it may rain. — مجھے ڈر ہے کہ بارش نہ ہو جائے۔\nالطَّقْسُ بَارِدٌ جِدًّا — at-taqsu bāridun jiddan — The weather is very cold. — موسم بہت ٹھنڈا ہے۔\nالسَّمَاءُ تُبْرِقُ — as-samāʾu tubriqu — There is lightning in the sky. — آسمان میں بجلی چمک رہی ہے۔\nالسَّحَابُ يَرْعَدُ — as-sahābu yarʿadu — The clouds are thundering. — بادل گرج رہے ہیں۔\nالسَّمَاءُ تُمْطِرُ — as-samāʾu tumtiru — It is raining. — بارش ہو رہی ہے۔\nيَا لَهُ مِنْ مَطَرٍ غَزِيرٍ! — yā lahu min matarin ghazīrin! — How heavy the rain is! — کتنی موسلادھار بارش ہے۔\nيَا لَهَا مِنْ رِيَاحٍ شَدِيدَةٍ! — yā lahā min riyāhin shadīdatin! — How strong the winds are! — کتنی تیز ہوائیں ہیں!\nالطَّقْسُ مُتَقَلِّبٌ جِدًّا — at-taqsu mutaqallibun jiddan — The weather is very changeable. — موسم بہت تغیر پذیر ہے۔\nالطَّقْسُ جَمِيلٌ جِدًّا — at-taqsu jamīlun jiddan — The weather is very beautiful. — موسم بہت سہانا ہے۔\nالطَّقْسُ رَائِعٌ — at-taqsu rāʾiʿun — The weather is excellent. — موسم نہایت شاندار ہے۔\nالطَّقْسُ بَهِيجٌ جِدًّا — at-taqsu bahījun jiddan — The weather is extremely pleasant. — موسم بہت خوش گوار ہے۔\nالطَّقْسُ دَافِئٌ — at-taqsu dāfiʾun — The weather is hot. — موسم گرم ہے۔\nالطَّقْسُ هَادِئٌ تَمَامًا — at-taqsu hādiʾun tamāman — The weather is quite calm. — موسم بالکل پرسکون ہے۔\nالْجَوُّ رَطْبٌ — al-jawwu ratbun — The air is humid. — ہوا مرطوب ہے۔\nالطَّقْسُ زَمْهَرِيرٌ — at-taqsu zamharīrun — The weather is bitterly cold (freezing). — موسم جم بستہ کر دینے والا ہے۔\nأَرْتَجِفُ مِنَ الْبَرْدِ — artajifu mina al-bardi — I am shivering because of the cold. — میں سردی سے کانپ رہا ہوں۔\nيَا لَهُ مِنْ طَقْسٍ شَنِيعٍ! — yā lahu min taqsin shanīʿin! — How bad the weather is! — کیسا بے ہودہ موسم ہے۔\nاُنْظُرْ إِلَى قَوْسِ الْقُزَحِ — unzur ilā qawsi al-quzahi — Look at the rainbow. — قوس قزح کو دیکھئے۔\nإِنَّهَا عَلَامَةٌ لِتَحَسُّنِ الطَّقْسِ — innahā ʿalāmatun litahassuni at-taqsi — It's a sign that the weather is getting better (improving). — یہ موسم بہتر ہونے کی علامت ہے۔\nالشَّمْسُ آخِذَةٌ فِي الظُّهُورِ ثَانِيَةً — ash-shamsu ākhidhatun fī az-zuhūri thāniyatan — The sun is coming out again. — سورج دوبارہ نکل رہا ہے۔\nأَرْجُو أَنْ يُصْبِحَ الطَّقْسُ صَحْوًا — arjū an yusbiha at-taqsu sahwan — I hope that the weather will become clear. — مجھے امید ہے کہ موسم صاف ہو جائے گا۔\nالرِّيَاحُ آخِذَةٌ فِي السُّكُونِ — ar-riyāhu ākhidhatun fī as-sukūni — The winds are getting lighter. — ہوائیں ہلکی ہونے لگی ہیں۔\nتَوَقَّفَ هُطُولُ الْمَطَرِ — tawaqqafa hutūlu al-matari — The rain has stopped. — بارش رک گئی۔\nيُوجَدُ وَحْلٌ كَثِيرٌ فِي الشَّوَارِعِ — yūjadu wahlun kathīrun fī ash-shawāriʿi — There is too much mud on the streets. — سڑکوں پر بے حد کیچڑ ہے۔\nأَشْرَقَتِ الشَّمْسُ — ashraqati ash-shamsu — The sun has risen. — سورج نکل آیا۔\nغَرَبَتِ الشَّمْسُ — gharabati ash-shamsu — The sun has set. — سورج ڈوب گیا۔\nاللَّيْلُ مُظْلِمٌ — al-laylu muzlimun — The night is dark. — رات تاریک ہے۔\nالسَّمَاءُ صَحْوٌ — as-samāʾu sahwun — The sky is clear. — مطلع صاف ہے۔\nالْبَدْرُ كَامِلٌ — al-badru kāmilun — It is a full moon. — چاند پورا ہے۔\nاُنْظُرْ إِلَى الْهِلَالِ — unzur ilā al-hilāli — Look at the new moon. — نیا چاند دیکھئے۔\nالْجَوُّ بَارِدٌ كَالشِّتَاءِ — al-jawwu bāridun kālshshitāʾi — The weather is cold like winter. — موسم سردیوں کی طرح ٹھنڈا ہے۔\nيَا لَهُ مِنْ جَوٍّ حَارٍّ! — yā lahu min jawwin hārrin! — How hot it is! — اف کس قدر گرمی ہے!\nإِنِّي أَتَصَبَّبُ عَرَقًا — innī atasabbabu ʿaraqan — I am sweating too much / I am drenched in sweat. — میں پسینے سے شرابور ہو رہا ہوں۔\nمَاذَا تَقُولُ النَّشْرَةُ الْجَوِّيَّةُ؟ — mādhā taqūlu an-nashratu al-jawwiyyatu? — What does the weather forecast say? — موسم کی پیش گوئی کیا ہے؟\nإِنَّهَا تَقُولُ إِنَّنَا عَلَى أَبْوَابِ طَقْسٍ جَمِيلٍ — innahā taqūlu innanā ʿalā abwābi taqsin jamīlin — It says that the beautiful weather is about to begin. — اس کا کہنا ہے کہ خوب صورت موسم شروع ہونے والا ہے۔\nلَا يُوجَدُ تَغَيُّرٌ مَحْسُوسٌ فِي دَرَجَةِ الْحَرَارَةِ — lā yūjadu taghayyurun mahsūsun fī darajati al-harārati — There is not much change in the temperature. — درجہ حرارت میں کوئی خاص تبدیلی نہیں ہے۔\nسَتَكُونُ هُنَاكَ سُحُبٌ صَبَاحِيَّةٌ تَنْقَشِعُ تَدْرِيجِيًّا — satakūnu hunāka suhubun sabāhiyyatun tanqashiʿu tadrījiyyan — There will be clouds in the morning which will clear away gradually. — صبح کو بادل رہیں گے جو آہستہ آہستہ چھٹ جائیں گے۔\nهَلْ كَانَ الطَّقْسُ ضَبَابِيًّا أَمْسِ؟ — hal kāna at-taqsu dabābiyyan amsi? — Was the weather foggy yesterday? — کیا کل موسم کہر آلود تھا؟\nهَلِ الطَّقْسُ رَدِيءٌ؟ — hali at-taqsu radīʾun? — Is the weather bad? — کیا موسم خراب ہے؟\nهَلِ الطَّقْسُ مُغْبِرٌّ؟ — hali at-taqsu mughbirrun? — Is the weather dusty? — کیا موسم غبار آلود ہے؟\nالطَّقْسُ عَاصِفٌ — at-taqsu ʿāsifun — The weather is windy. — موسم آندھی لیے ہوئے۔\nإِنَّهَا عَاصِفَةٌ بَرَدِيَّةٌ — innahā ʿāsifatun baradiyyatun — It is a hailstorm. — یہ طوفان ژالہ باری ہے۔\nإِنَّهَا عَاصِفَةٌ رَعْدِيَّةٌ — innahā ʿāsifatun raʿdiyyatun — It is a thunderstorm. — یہ طوفان برق و باراں ہے۔\nإِنَّهَا عَاصِفَةٌ رَمْلِيَّةٌ — innahā ʿāsifatun ramliyyatun — It is a sandstorm. — گرد و غبار والی آندھی ہے۔\nإِنَّهَا عَاصِفَةٌ مَطَرِيَّةٌ — innahā ʿāsifatun matariyyatun — It is a rainstorm. — یہ طوفانی بارش ہے۔\nاِفْتَحِ النَّافِذَةَ وَانْظُرْ كَيْفَ الطَّقْسُ — iftahi an-nāfidhata wānzur kayfa at-taqsu — Open the window and see how is the weather! — کھڑکی کھولیے اور دیکھئے موسم کیسا ہے۔\nالشَّمْسُ سَاطِعَةٌ غَيْرَ أَنَّ الطَّقْسَ بَارِدٌ جِدًّا — ash-shamsu sātiʿatun ghayra anna at-taqsa bāridun jiddan — The sun is shining, but the weather is very cold. — سورج چمک رہا ہے لیکن موسم بہت ٹھنڈا ہے۔\nأَخْشَى أَنْ تَهُبَّ عَلَيْنَا رِيَاحٌ شَدِيدَةٌ مَصْحُوبَةٌ بِالثَّلْجِ — akhshā an tahubba ʿalaynā riyāhun shadīdatun mashūbatun bilththalji — I am afraid we may have a blizzard (windstorms with ice). — مجھے ڈر ہے کہ شدید برفانی طوفان نہ آ جائے۔"
+    },
+    {
+     "title": "الْفُصُولُ — موسم",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو چوبیسواں سبق",
+     "body": "الْفُصُولُ — al-fusūlu — The Seasons — موسم\n\nفَصْلُ الرَّبِيعِ — faslu ar-rabīʿi — Spring — موسم بہار\nفَصْلُ الصَّيْفِ — faslu as-sayfi — Summer — موسم گرما\nفَصْلُ الْخَرِيفِ — faslu al-kharīfi — Autumn — موسم خزاں\nفَصْلُ الشِّتَاءِ — faslu ash-shitāʾi — Winter — موسم سرما"
+    },
+    {
+     "title": "التَّعْبِيرُ عَنِ الْمَشَاعِرِ — جذبات کا اظہار",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو پچیسواں سبق",
+     "body": "التَّعْبِيرُ عَنِ الْمَشَاعِرِ — at-taʿbīru ʿani al-mashāʿiri — Expression of Feelings — جذبات کا اظہار\n\nإِنِّي لَأَشْعُرُ بِابْتِهَاجٍ شَدِيدٍ — innī laʾashʿuru bibtihājin shadīdin — I have a feeling of great pleasure. — میں بے حد خوشی محسوس کر رہا ہوں۔\nأَشْعُرُ بِعَدَمِ الِارْتِيَاحِ — ashʿuru biʿadami al-rtiyāhi — I have a feeling of discomfort. — مجھے بے آرامی محسوس ہو رہی ہے۔\nأَشْعُرُ بِغَايَةِ السَّعَادَةِ — ashʿuru bighāyati as-saʿādati — I am very happy. — مجھے بڑی خوشی ہے۔\nأَشْعُرُ بِقَلَقٍ شَدِيدٍ — ashʿuru biqalaqin shadīdin — I am very upset. — میں بڑی پریشانی محسوس کر رہا ہوں۔\nإِنِّي شَدِيدُ الْحُزْنِ عَلَى وَفَاتِهِ — innī shadīdu al-huzni ʿalā wafātihi — I am extremely grieved at his demise. — مجھے اس کے انتقال کا بے حد رنج ہے۔\nإِنَّ قَلْبِي يَرِقُّ لَهُ — inna qalbī yariqqu lahu — I pity him / take pity on him. — مجھے اس پر ترس آتا ہے۔\nأَلَا يَرِقُّ قَلْبُكَ لِي؟ — alā yariqqu qalbuka lī? — Do you not pity me? — کیا تمہیں مجھ پر ترس نہیں آتا؟\nلَدَيَّ شُعُورٌ بِأَنَّ مَكْرُوهًا عَلَى وَشَكِ الْحُدُوثِ — ladayya shuʿūrun biʾanna makrūhan ʿalā washaki al-hudūthi — I have a feeling that something unfortunate is going to happen. — مجھے ایسا محسوس ہوتا ہے کہ کوئی ناخوشگوار بات ہونے والی ہے۔\nإِنَّنَا جَمِيعًا نُشَاطِرُكَ الْأَحْزَانَ فِي مِحْنَتِكَ — innanā jamīʿan nushātiruka al-ʾahzāna fī mihnatika — We all share your griefs in your ordeal. — آپ کی اس آزمائش میں ہم سب آپ کے شریک غم ہیں۔\nعِنْدِي نَفْسُ الشُّعُورِ — ʿindī nafsu ash-shuʿūri — I have the same feeling. — میں بھی ایسا ہی محسوس کرتا ہوں۔\nيَا لَهُ مِنْ شُعُورٍ مُلِحٍّ! — yā lahu min shuʿūrin mulihhin! — What a great feeling is this! — کیا زبردست احساس ہے!\nإِنِّي أَشْعُرُ بِاضْطِرَابٍ كُلَّمَا خَطَرَ لِي ذٰلِكَ — innī ashʿuru bidtirābin kullamā khatara lī dhālika — I become upset whenever it comes to my mind. — مجھے جب بھی اس کا خیال آتا ہے تو میں پریشان ہو جاتا ہوں۔\nإِنَّ شُعُورِي بِالْوَحْدَةِ يَزْدَادُ بِاطِّرَادٍ — inna shuʿūrī bilwahdati yazdādu bittirādin — My feeling of loneliness is increasing continuously. — میرا تنہائی کا احساس بڑھتا جا رہا ہے۔\nهَلْ لَدَيْكَ نَفْسُ الشُّعُورِ؟ — hal ladayka nafsu ash-shuʿūri? — Do you have the same feeling? — کیا آپ بھی ایسا محسوس کرتے ہیں؟\nأَظُنُّ أَنَّ الشُّعُورَ مُتَبَادَلٌ — azunnu anna ash-shuʿūra mutabādalun — I think that the feeling is mutual. — میرا خیال ہے کہ احساس دو طرفہ ہے۔\nإِنِّي أُقَدِّرُ شُعُورَكَ — innī uqaddiru shuʿūraka — I appreciate your feeling. — میں آپ کے جذبے کی قدر کرتا ہوں۔"
     }
    ]
   }
@@ -141615,6 +141640,688 @@
    "pl": "حَدَقٌ وَحَدَقَاتٌ وَأَحْدَاقٌ وَحِدَاقٌ",
    "gr": "",
    "en": "pupil of eye",
+   "tr": ""
+  },
+  {
+   "fa": "طقس",
+   "v": "طَقْسٌ",
+   "ro": "taqsun",
+   "ur": "موسم",
+   "pos": "اسم",
+   "root": "ط ق س",
+   "pl": "",
+   "en": "weather",
+   "tr": ""
+  },
+  {
+   "fa": "نزهة",
+   "v": "نُزْهَةٌ",
+   "ro": "nuzhatun",
+   "ur": "تفریح، سیر",
+   "pos": "اسم",
+   "root": "ن ز ه",
+   "pl": "نُزْهَاتٌ",
+   "en": "outing; walk",
+   "tr": ""
+  },
+  {
+   "fa": "غيم",
+   "v": "غَيْمٌ",
+   "ro": "ghaymun",
+   "ur": "بادل",
+   "pos": "اسم",
+   "root": "غ ي م",
+   "pl": "غُيُومٌ",
+   "en": "cloud",
+   "tr": ""
+  },
+  {
+   "fa": "ملبدة",
+   "v": "مُلَبَّدَةٌ",
+   "ro": "mulabbadatun",
+   "ur": "چھائی ہوئی",
+   "pos": "صفت",
+   "root": "ل ب د",
+   "pl": "",
+   "en": "overcast",
+   "tr": ""
+  },
+  {
+   "fa": "غزير",
+   "v": "غَزِيرٌ",
+   "ro": "ghazīrun",
+   "ur": "موسلادھار، کثیر",
+   "pos": "صفت",
+   "root": "غ ز ر",
+   "pl": "",
+   "en": "heavy; abundant",
+   "tr": ""
+  },
+  {
+   "fa": "متقلب",
+   "v": "مُتَقَلِّبٌ",
+   "ro": "mutaqallibun",
+   "ur": "تغیر پذیر",
+   "pos": "صفت",
+   "root": "ق ل ب",
+   "pl": "",
+   "en": "changeable",
+   "tr": ""
+  },
+  {
+   "fa": "بهيج",
+   "v": "بَهِيجٌ",
+   "ro": "bahījun",
+   "ur": "خوش گوار",
+   "pos": "صفت",
+   "root": "ب ه ج",
+   "pl": "",
+   "en": "pleasant",
+   "tr": ""
+  },
+  {
+   "fa": "دافئ",
+   "v": "دَافِئٌ",
+   "ro": "dāfiʾun",
+   "ur": "گرم",
+   "pos": "صفت",
+   "root": "د ف أ",
+   "pl": "",
+   "en": "warm",
+   "tr": ""
+  },
+  {
+   "fa": "هادئ",
+   "v": "هَادِئٌ",
+   "ro": "hādiʾun",
+   "ur": "پرسکون",
+   "pos": "صفت",
+   "root": "ه د أ",
+   "pl": "",
+   "en": "calm",
+   "tr": ""
+  },
+  {
+   "fa": "رطب",
+   "v": "رَطْبٌ",
+   "ro": "ratbun",
+   "ur": "مرطوب",
+   "pos": "صفت",
+   "root": "ر ط ب",
+   "pl": "",
+   "en": "humid",
+   "tr": ""
+  },
+  {
+   "fa": "زمهرير",
+   "v": "زَمْهَرِيرٌ",
+   "ro": "zamharīrun",
+   "ur": "شدید سردی",
+   "pos": "اسم",
+   "root": "ز م ه ر",
+   "pl": "",
+   "en": "bitter cold",
+   "tr": ""
+  },
+  {
+   "fa": "أرتجف",
+   "v": "أَرْتَجِفُ",
+   "ro": "artajifu",
+   "ur": "میں کانپتا ہوں",
+   "pos": "فعل",
+   "root": "ر ج ف",
+   "pl": "",
+   "en": "I shiver",
+   "tr": ""
+  },
+  {
+   "fa": "شنيع",
+   "v": "شَنِيعٌ",
+   "ro": "shanīʿun",
+   "ur": "بے ہودہ، برا",
+   "pos": "صفت",
+   "root": "ش ن ع",
+   "pl": "",
+   "en": "bad; ugly",
+   "tr": ""
+  },
+  {
+   "fa": "قزح",
+   "v": "قُزَحٌ",
+   "ro": "quzahun",
+   "ur": "قوس قزح",
+   "pos": "اسم",
+   "root": "ق ز ح",
+   "pl": "",
+   "en": "rainbow",
+   "tr": ""
+  },
+  {
+   "fa": "تحسن",
+   "v": "تَحَسُّنٌ",
+   "ro": "tahassunun",
+   "ur": "بہتری",
+   "pos": "اسم",
+   "root": "ح س ن",
+   "pl": "",
+   "en": "improvement",
+   "tr": ""
+  },
+  {
+   "fa": "صحو",
+   "v": "صَحْوٌ",
+   "ro": "sahwun",
+   "ur": "صاف مطلع",
+   "pos": "اسم",
+   "root": "ص ح و",
+   "pl": "",
+   "en": "clear weather",
+   "tr": ""
+  },
+  {
+   "fa": "هطول",
+   "v": "هُطُولٌ",
+   "ro": "hutūlun",
+   "ur": "برسنا",
+   "pos": "اسم",
+   "root": "ه ط ل",
+   "pl": "",
+   "en": "falling of rain",
+   "tr": ""
+  },
+  {
+   "fa": "هلال",
+   "v": "هِلَالٌ",
+   "ro": "hilālun",
+   "ur": "نیا چاند",
+   "pos": "اسم",
+   "root": "ه ل ل",
+   "pl": "",
+   "en": "new moon",
+   "tr": ""
+  },
+  {
+   "fa": "نشرة",
+   "v": "نَشْرَةٌ",
+   "ro": "nashratun",
+   "ur": "نشریہ، بلیٹن",
+   "pos": "اسم",
+   "root": "ن ش ر",
+   "pl": "",
+   "en": "bulletin; forecast",
+   "tr": ""
+  },
+  {
+   "fa": "تنقشع",
+   "v": "تَنْقَشِعُ",
+   "ro": "tanqashiʿu",
+   "ur": "چھٹ جاتی ہے",
+   "pos": "فعل",
+   "root": "ق ش ع",
+   "pl": "",
+   "en": "clears away",
+   "tr": ""
+  },
+  {
+   "fa": "ضبابي",
+   "v": "ضَبَابِيٌّ",
+   "ro": "dabābiyyun",
+   "ur": "کہر آلود",
+   "pos": "صفت",
+   "root": "ض ب ب",
+   "pl": "",
+   "en": "foggy",
+   "tr": ""
+  },
+  {
+   "fa": "مغبر",
+   "v": "مُغْبِرٌّ",
+   "ro": "mughbirrun",
+   "ur": "غبار آلود",
+   "pos": "صفت",
+   "root": "غ ب ر",
+   "pl": "",
+   "en": "dusty",
+   "tr": ""
+  },
+  {
+   "fa": "عاصف",
+   "v": "عَاصِفٌ",
+   "ro": "ʿāsifun",
+   "ur": "آندھی والا",
+   "pos": "صفت",
+   "root": "ع ص ف",
+   "pl": "",
+   "en": "windy",
+   "tr": ""
+  },
+  {
+   "fa": "عاصفة",
+   "v": "عَاصِفَةٌ",
+   "ro": "ʿāsifatun",
+   "ur": "طوفان، آندھی",
+   "pos": "اسم",
+   "root": "ع ص ف",
+   "pl": "",
+   "en": "storm",
+   "tr": ""
+  },
+  {
+   "fa": "ساطعة",
+   "v": "سَاطِعَةٌ",
+   "ro": "sātiʿatun",
+   "ur": "چمکتی ہوئی",
+   "pos": "صفت",
+   "root": "س ط ع",
+   "pl": "",
+   "en": "shining",
+   "tr": ""
+  },
+  {
+   "fa": "مصحوبة",
+   "v": "مَصْحُوبَةٌ",
+   "ro": "mashūbatun",
+   "ur": "کے ساتھ",
+   "pos": "صفت",
+   "root": "ص ح ب",
+   "pl": "",
+   "en": "accompanied",
+   "tr": ""
+  },
+  {
+   "fa": "ابتهاج",
+   "v": "اِبْتِهَاجٌ",
+   "ro": "ibtihājun",
+   "ur": "خوشی",
+   "pos": "اسم",
+   "root": "ب ه ج",
+   "pl": "",
+   "en": "pleasure; joy",
+   "tr": ""
+  },
+  {
+   "fa": "ارتياح",
+   "v": "اِرْتِيَاحٌ",
+   "ro": "irtiyāhun",
+   "ur": "آرام، سکون",
+   "pos": "اسم",
+   "root": "ر و ح",
+   "pl": "",
+   "en": "comfort",
+   "tr": ""
+  },
+  {
+   "fa": "سعادة",
+   "v": "سَعَادَةٌ",
+   "ro": "saʿādatun",
+   "ur": "خوشی، سعادت",
+   "pos": "اسم",
+   "root": "س ع د",
+   "pl": "",
+   "en": "happiness",
+   "tr": ""
+  },
+  {
+   "fa": "وفاة",
+   "v": "وَفَاةٌ",
+   "ro": "wafātun",
+   "ur": "انتقال، وفات",
+   "pos": "اسم",
+   "root": "و ف ي",
+   "pl": "",
+   "en": "demise; death",
+   "tr": ""
+  },
+  {
+   "fa": "يرق",
+   "v": "يَرِقُّ",
+   "ro": "yariqqu",
+   "ur": "ترس آتا ہے",
+   "pos": "فعل",
+   "root": "ر ق ق",
+   "pl": "",
+   "en": "pities",
+   "tr": ""
+  },
+  {
+   "fa": "حدوث",
+   "v": "حُدُوثٌ",
+   "ro": "hudūthun",
+   "ur": "واقع ہونا",
+   "pos": "اسم",
+   "root": "ح د ث",
+   "pl": "",
+   "en": "happening",
+   "tr": ""
+  },
+  {
+   "fa": "نشاطر",
+   "v": "نُشَاطِرُ",
+   "ro": "nushātiru",
+   "ur": "ہم شریک ہوتے ہیں",
+   "pos": "فعل",
+   "root": "ش ط ر",
+   "pl": "",
+   "en": "we share",
+   "tr": ""
+  },
+  {
+   "fa": "محنة",
+   "v": "مِحْنَةٌ",
+   "ro": "mihnatun",
+   "ur": "آزمائش",
+   "pos": "اسم",
+   "root": "م ح ن",
+   "pl": "",
+   "en": "ordeal",
+   "tr": ""
+  },
+  {
+   "fa": "اضطراب",
+   "v": "اِضْطِرَابٌ",
+   "ro": "idtirābun",
+   "ur": "پریشانی، بے چینی",
+   "pos": "اسم",
+   "root": "ض ر ب",
+   "pl": "",
+   "en": "disturbance; upset",
+   "tr": ""
+  },
+  {
+   "fa": "وحدة",
+   "v": "وَحْدَةٌ",
+   "ro": "wahdatun",
+   "ur": "تنہائی",
+   "pos": "اسم",
+   "root": "و ح د",
+   "pl": "",
+   "en": "loneliness",
+   "tr": ""
+  },
+  {
+   "fa": "يزداد",
+   "v": "يَزْدَادُ",
+   "ro": "yazdādu",
+   "ur": "بڑھتا ہے",
+   "pos": "فعل",
+   "root": "ز ي د",
+   "pl": "",
+   "en": "increases",
+   "tr": ""
+  },
+  {
+   "fa": "اطراد",
+   "v": "اِطِّرَادٌ",
+   "ro": "ittirādun",
+   "ur": "مسلسل بڑھنا",
+   "pos": "اسم",
+   "root": "ط ر د",
+   "pl": "",
+   "en": "continuous increase",
+   "tr": ""
+  },
+  {
+   "fa": "متبادل",
+   "v": "مُتَبَادَلٌ",
+   "ro": "mutabādalun",
+   "ur": "دو طرفہ",
+   "pos": "صفت",
+   "root": "ب د ل",
+   "pl": "",
+   "en": "mutual",
+   "tr": ""
+  },
+  {
+   "fa": "أقدر",
+   "v": "أُقَدِّرُ",
+   "ro": "uqaddiru",
+   "ur": "میں قدر کرتا ہوں",
+   "pos": "فعل",
+   "root": "ق د ر",
+   "pl": "",
+   "en": "I appreciate",
+   "tr": ""
+  },
+  {
+   "fa": "ميكة",
+   "v": "الْمِيكَةُ",
+   "ro": "al-mīkatu",
+   "ur": "ابرق",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Mica",
+   "tr": ""
+  },
+  {
+   "fa": "زئبق",
+   "v": "الزِّئْبَقُ",
+   "ro": "az-ziʾbaqu",
+   "ur": "پارا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Mercury",
+   "tr": ""
+  },
+  {
+   "fa": "نحاس",
+   "v": "النُّحَاسُ",
+   "ro": "an-nuhāsu",
+   "ur": "تانبا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Copper",
+   "tr": ""
+  },
+  {
+   "fa": "النحاس الأصفر",
+   "v": "النُّحَاسُ الْأَصْفَرُ",
+   "ro": "an-nuhāsu al-ʾasfaru",
+   "ur": "پیتل",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Brass",
+   "tr": ""
+  },
+  {
+   "fa": "قصدير",
+   "v": "الْقَصْدِيرُ",
+   "ro": "al-qasdīru",
+   "ur": "رانگ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Tin",
+   "tr": ""
+  },
+  {
+   "fa": "زنك",
+   "v": "الزِّنْكُ",
+   "ro": "az-zinku",
+   "ur": "جست",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Zinc",
+   "tr": ""
+  },
+  {
+   "fa": "زرنيخ",
+   "v": "زَرْنِيخٌ",
+   "ro": "zarnīkhun",
+   "ur": "زہر، سنکھیا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Arsenic",
+   "tr": ""
+  },
+  {
+   "fa": "مسكوفيط",
+   "v": "الْمَسْكُوفِيطُ",
+   "ro": "al-maskūfītu",
+   "ur": "سفید ابرق",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Muscovite",
+   "tr": ""
+  },
+  {
+   "fa": "الطفل الصفحي",
+   "v": "الطَّفْلُ الصَّفْحِيُّ",
+   "ro": "at-taflu as-safhiyyu",
+   "ur": "سلیٹی پتھر",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Shale",
+   "tr": ""
+  },
+  {
+   "fa": "رصاص أبيض",
+   "v": "رَصَاصٌ أَبْيَضُ",
+   "ro": "rasāsun abyadu",
+   "ur": "سفید سیسہ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "White lead",
+   "tr": ""
+  },
+  {
+   "fa": "الحجر الصابوني",
+   "v": "الْحَجَرُ الصَّابُونِيُّ",
+   "ro": "al-hajaru as-sābūniyyu",
+   "ur": "سیل کھڑی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Soap Stone",
+   "tr": ""
+  },
+  {
+   "fa": "العقيق الأحمر",
+   "v": "الْعَقِيقُ الْأَحْمَرُ",
+   "ro": "al-ʿaqīqu al-ʾahmaru",
+   "ur": "عقیق",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Cornelian",
+   "tr": ""
+  },
+  {
+   "fa": "طبشورة",
+   "v": "طَبْشُورَةٌ",
+   "ro": "tabshūratun",
+   "ur": "چاک، کھریا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Chalk",
+   "tr": ""
+  },
+  {
+   "fa": "المغرة الحمراء",
+   "v": "الْمَغْرَةُ الْحَمْرَاءُ",
+   "ro": "al-maghratu al-hamrāʾu",
+   "ur": "گیرو",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Red ochre",
+   "tr": ""
+  },
+  {
+   "fa": "تراب القصار",
+   "v": "تُرَابُ الْقَصَّارِ",
+   "ro": "turābu al-qassāri",
+   "ur": "ملتانی مٹی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Fuller's earth",
+   "tr": ""
+  },
+  {
+   "fa": "الزاج الأزرق",
+   "v": "الزَّاجُ الْأَزْرَقُ",
+   "ro": "az-zāju al-ʾazraqu",
+   "ur": "نیلا تھوتھا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Blue vitriol",
+   "tr": ""
+  },
+  {
+   "fa": "الرهج الأصفر",
+   "v": "الرَّهَجُ الْأَصْفَرُ",
+   "ro": "ar-rahaju al-ʾasfaru",
+   "ur": "ہڑتال",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Orpiment",
+   "tr": ""
+  },
+  {
+   "fa": "محك الذهب",
+   "v": "مِحَكُّ الذَّهَبِ",
+   "ro": "mihakku adh-dhahabi",
+   "ur": "کسوٹی",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Touchstone",
+   "tr": ""
+  },
+  {
+   "fa": "ألماس",
+   "v": "أَلْمَاسٌ",
+   "ro": "almāsun",
+   "ur": "ہیرا",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Diamond",
+   "tr": ""
+  },
+  {
+   "fa": "ياقوت أحمر",
+   "v": "يَاقُوتٌ أَحْمَرُ",
+   "ro": "yāqūtun ahmaru",
+   "ur": "روبی، لعل",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Ruby",
+   "tr": ""
+  },
+  {
+   "fa": "بلور",
+   "v": "بِلَّوْرٌ",
+   "ro": "billawrun",
+   "ur": "بلور",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Crystal",
+   "tr": ""
+  },
+  {
+   "fa": "رخام",
+   "v": "رُخَامٌ",
+   "ro": "rukhāmun",
+   "ur": "سنگ مرمر",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "Marble",
    "tr": ""
   }
  ],
