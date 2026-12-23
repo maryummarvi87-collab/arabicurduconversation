@@ -1,5 +1,5 @@
 {
- "version": 382,
+ "version": 383,
  "updated": "2026-12-23",
  "lessons": [
   {
@@ -2000,6 +2000,31 @@
      "title": "أَشْهُرُ السَّنَةِ — سال کے مہینے",
      "subtitle": "عربی انگلش اردو بول چال — ایک سو تیسواں سبق",
      "body": "أَشْهُرُ السَّنَةِ — ashhuru as-sanati — Months of the Year — سال کے مہینے\n\nيَنَايِرُ (كَانُونُ الثَّانِي) — yanāyiru (kānūnu ath-thānī) — January — جنوری\nفَبْرَايِرُ (شُبَاطُ) — fabrāyiru (shubātu) — February — فروری\nمَارِسُ — mārisu — March — مارچ\nأَبْرِيلُ (نَيْسَانُ) — abrīlu (naysānu) — April — اپریل\nمَايُو (أَيَّارُ) — māyū (ayyāru) — May — مئی\nيُونِيُو (حَزِيرَانُ) — yūniyū (hazīrānu) — June — جون\nيُولِيُو (تَمُّوزُ) — yūliyū (tammūzu) — July — جولائی\nأُغُسْطُسُ (آبُ) — ughustusu (ābu) — August — اگست\nسِبْتَمْبِرُ (أَيْلُولُ) — sibtambiru (aylūlu) — September — ستمبر\nأُكْتُوبِرُ (تِشْرِينُ الْأَوَّلُ) — uktūbiru (tishrīnu al-ʾawwalu) — October — اکتوبر\nنُوفَمْبِرُ (تِشْرِينُ الثَّانِي) — nūfambiru (tishrīnu ath-thānī) — November — نومبر\nدِيسَمْبِرُ (كَانُونُ الْأَوَّلُ) — dīsambiru (kānūnu al-ʾawwalu) — December — دسمبر"
+    },
+    {
+     "title": "الْإِشَارَاتُ وَالتَّحْذِيرَاتُ — علامات اور نوٹس",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو اکتیسواں سبق",
+     "body": "الْإِشَارَاتُ وَالتَّحْذِيرَاتُ — al-ʾishārātu wālttahdhīrātu — Signs and Notices — علامات اور نوٹس\n\nاِحْتَرِسْ، اِحْذَرْ — ihtaris, ihdhar — Caution! Beware! — ہوشیار، خبردار\nاِحْتَرِسْ مِنَ الْكَلْبِ — ihtaris mina al-kalbi — Beware of the dog! — کتے سے ہوشیار\nاِدْفَعْ — idfaʿ — Push — دھکا دیجیے\nاِسْتِعْلَامَاتٌ — istiʿlāmātun — Information / Enquiry — انکوائری\nخَاصٌّ — khāssun — Private — پرائیویٹ\nإِلَى الْيَمِينِ — ilā al-yamīni — To the right — دائیں جانب\nإِلَى الْيَسَارِ — ilā al-yasāri — To the left — بائیں جانب\nالشَّارِعُ مُغْلَقٌ — ash-shāriʿu mughlaqun — Road is closed — راستہ بند ہے\nخَطَرٌ — khatarun — Danger — خطرہ\nخَطَرُ الْمَوْتِ — khataru al-mawti — Mortal danger — موت کا خطرہ\nمَخْرَجٌ — makhrajun — Exit — باہر (آنے کا راستہ)\nدُخُولٌ — dukhūlun — Entrance — اندر (جانے کا راستہ)\nلِلْمُشَاةِ — lilmushāti — Pedestrians only — پیدل چلنے والوں کے لیے\nطَرِيقٌ خَطَأٌ — tarīqun khataʾun — Wrong way — غلط راستہ\nمُغْلَقٌ لِلتَّحْسِينِ — mughlaqun lilttahsīni — Closed for repair work — مرمت کی وجہ سے بند ہے\nالدُّخُولُ مَجَّانًا — ad-dukhūlu majjānan — Admission free — داخلہ مفت ہے\nدُقَّ الْجَرَسَ مِنْ فَضْلِكَ — duqqa al-jarasa min fadlika — Please ring the bell — براہ کرم گھنٹی بجائیے\nرِجَالٌ — rijālun — Gentleman — مرد\nسَيِّدَاتٌ — sayyidātun — Ladies — عورتیں\nلِلْإِيجَارِ — lilʾījāri — For rent / To let — کرائے کے لیے\nمُبَاعٌ — mubāʿun — Sold out — فروخت شدہ\nاِنْتَبِهْ لِلْحَشِيشِ — intabih lilhashīshi — Keep away from the grass — گھاس سے الگ چلیے\nهُدُوءٌ — hudūʾun — Keep silence — خاموش رہیے\nاِضْغَطْ — idghat — Press — دبائیے\nهَذَا الْمَاءُ غَيْرُ صَالِحٍ لِلشُّرْبِ — hadhā al-māʾu ghayru sālihin lilshshurbi — This water is not good for drinking. — یہ پانی پینے کے قابل نہیں ہے\nهَذِهِ مِنْطَقَةٌ مَحْظُورَةٌ — hadhihi mintaqatun mahzūratun — This is a prohibited area — یہ ممنوعہ علاقہ ہے\nمَمْنُوعُ التَّدْخِينِ — mamnūʿu at-tadkhīni — No smoking — سگریٹ نوشی منع ہے\nاِتَّجِهْ لِلْيَمِينِ — ittajih lilyamīni — Go to the right — دائیں چلیے\nاِتَّجِهْ لِلْيَسَارِ — ittajih lilyasāri — Go to the left — بائیں چلیے\nالطَّرِيقُ مَفْتُوحٌ — at-tarīqu maftūhun — Road is open — راستہ کھلا ہے\nالطَّرِيقُ مُغْلَقٌ — at-tarīqu mughlaqun — Road is closed — راستہ بند ہے\nمَمْنُوعُ التَّصْوِيرِ — mamnūʿu at-taswīri — No photographs — فوٹو لینا منع ہے\nمَمْنُوعُ اللَّمْسِ — mamnūʿu al-lamsi — Don't touch — چھونا منع ہے\nمَمْنُوعُ الْمُرُورِ — mamnūʿu al-murūri — No crossing — گزرنا منع ہے\nمِنْطَقَةٌ عَسْكَرِيَّةٌ — mintaqatun ʿaskariyyatun — Military area — فوجی علاقہ"
+    },
+    {
+     "title": "حُكُومَاتٌ وَإِدَارَاتٌ — حکومتیں اور شعبے",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو بتیسواں سبق",
+     "body": "حُكُومَاتٌ وَإِدَارَاتٌ — hukūmātun waʾidārātun — Governments and Departments — حکومتیں اور شعبے\n\nإِمْبَرَاطُورِيَّةٌ — imbarātūriyyatun — Empire — سلطنت\nمَمْلَكَةٌ — mamlakatun — Kingdom — مملکت\nمُلُوكِيَّةٌ — mulūkiyyatun — Imperialism — بادشاہت\nجُمْهُورِيَّةٌ — jumhūriyyatun — Republic — جمہوریت\nدِيمُقْرَاطِيَّةٌ — dīmuqrātiyyatun — Democracy — جمہوریت\nإِمْبَرَاطُورٌ — imbarātūrun — Emperor — شہنشاہ\nمَلِكٌ — malikun — King — بادشاہ\nرَئِيسٌ — raʾīsun — President — صدر\nمَنْدُوبٌ سَامٍ — mandūbun sāmin — High Commissioner — ہائی کمشنر\nمَنْدُوبِيَّةٌ سَامِيَّةٌ — mandūbiyyatun sāmiyyatun — High Commission — ہائی کمیشن\nمُسْتَعْمَرَةٌ — mustaʿmaratun — Colony — کالونی\nمَرْسُومٌ — marsūmun — Decree, ordinance — فرمان / حکم\nبَرْلَمَانٌ — barlamānun — Parliament — پارلیمنٹ\nمَجْلِسُ الْوُزَرَاءِ — majlisu al-wuzarāʾi — Council of ministers — کابینہ\nرَئِيسُ الْوُزَرَاءِ — raʾīsu al-wuzarāʾi — Prime minister — وزیر اعظم\nوِزَارَةُ الدَّاخِلِيَّةِ — wizāratu ad-dākhiliyyati — Ministry of Interior — وزارت داخلہ\nوِزَارَةُ الصِّحَّةِ — wizāratu as-sihhati — Ministry of Health — وزارت صحت\nوِزَارَةُ الْمَالِيَّةِ — wizāratu al-māliyyati — Ministry of Finance — وزارت خزانہ\nوِزَارَةُ التَّرْبِيَةِ — wizāratu at-tarbiyati — Ministry of Education — وزارت تعلیم\nوِزَارَةُ الدِّفَاعِ — wizāratu ad-difāʿi — Ministry of Defence — وزارت دفاع\nوِزَارَةُ الْاِقْتِصَادِ — wizāratu al-iqtisādi — Ministry of Economy — وزارت اقتصاد\nوِزَارَةُ الْأَشْغَالِ الْعَامَّةِ — wizāratu al-ʾashghāli al-ʿāmmati — Ministry of Public Works — وزارت امور عامہ / پبلک ورکس منسٹری\nوِزَارَةُ التَّمْوِينِ — wizāratu at-tamwīni — Ministry of Food Supply — وزارت سپلائی، وزارت ترسیلات\nوِزَارَةُ الْعَدْلِ — wizāratu al-ʿadli — Ministry of Justice — وزارت انصاف\nوِزَارَةُ الشُّؤُونِ الْاِجْتِمَاعِيَّةِ — wizāratu ash-shuʾūni al-ijtimāʿiyyati — Ministry of Social Affairs — وزارت برائے سماجی امور\nمَرْكَزُ الشُّرْطَةِ — markazu ash-shurtati — Police Station — پولیس اسٹیشن\nجِهَازُ الْمُخَابَرَاتِ — jihāzu al-mukhābarāti — Intelligence — محکمہ سراغ رسانی\nرَئِيسُ الْبَلَدِيَّةِ — raʾīsu al-baladiyyati — Mayor — میئر\nالْأَمْنُ الْعَامُّ — al-ʾamnu al-ʿāmmu — Public Security — تحفظ عامہ / پبلک سیکورٹی"
+    },
+    {
+     "title": "الْأَعْدَادُ — گنتی",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو تینتیسواں سبق",
+     "body": "الْأَعْدَادُ — al-ʾaʿdādu — Numbers — گنتی\n\nصِفْرٌ — sifrun — Zero — صفر\nوَاحِدٌ — wāhidun — One — ایک\nاِثْنَانِ — ithnāni — Two — دو\nثَلَاثَةٌ — thalāthatun — Three — تین\nأَرْبَعَةٌ — arbaʿatun — Four — چار\nخَمْسَةٌ — khamsatun — Five — پانچ\nسِتَّةٌ — sittatun — Six — چھ\nسَبْعَةٌ — sabʿatun — Seven — سات\nثَمَانِيَةٌ — thamāniyatun — Eight — آٹھ\nتِسْعَةٌ — tisʿatun — Nine — نو\nعَشَرَةٌ — ʿasharatun — Ten — دس\nأَحَدَ عَشَرَ — ahada ʿashara — Eleven — گیارہ\nاِثْنَا عَشَرَ — ithnā ʿashara — Twelve — بارہ\nثَلَاثَةَ عَشَرَ — thalāthata ʿashara — Thirteen — تیرہ\nأَرْبَعَةَ عَشَرَ — arbaʿata ʿashara — Fourteen — چودہ\nخَمْسَةَ عَشَرَ — khamsata ʿashara — Fifteen — پندرہ\nسِتَّةَ عَشَرَ — sittata ʿashara — Sixteen — سولہ\nسَبْعَةَ عَشَرَ — sabʿata ʿashara — Seventeen — سترہ\nثَمَانِيَةَ عَشَرَ — thamāniyata ʿashara — Eighteen — اٹھارہ\nتِسْعَةَ عَشَرَ — tisʿata ʿashara — Nineteen — انیس\nعِشْرُونَ — ʿishrūna — Twenty — بیس\nوَاحِدٌ وَعِشْرُونَ — wāhidun waʿishrūna — Twenty one — اکیس\nاِثْنَانِ وَعِشْرُونَ — ithnāni waʿishrūna — Twenty two — بائیس\nثَلَاثَةٌ وَعِشْرُونَ — thalāthatun waʿishrūna — Twenty three — تئیس\nأَرْبَعَةٌ وَعِشْرُونَ — arbaʿatun waʿishrūna — Twenty four — چوبیس\nخَمْسَةٌ وَعِشْرُونَ — khamsatun waʿishrūna — Twenty five — پچیس\nسِتَّةٌ وَعِشْرُونَ — sittatun waʿishrūna — Twenty six — چھبیس\nسَبْعَةٌ وَعِشْرُونَ — sabʿatun waʿishrūna — Twenty seven — ستائیس\nثَمَانِيَةٌ وَعِشْرُونَ — thamāniyatun waʿishrūna — Twenty eight — اٹھائیس\nتِسْعَةٌ وَعِشْرُونَ — tisʿatun waʿishrūna — Twenty nine — انتیس\nثَلَاثُونَ — thalāthūna — Thirty — تیس\nأَرْبَعُونَ — arbaʿūna — Forty — چالیس\nخَمْسُونَ — khamsūna — Fifty — پچاس\nسِتُّونَ — sittūna — Sixty — ساٹھ\nسَبْعُونَ — sabʿūna — Seventy — ستر\nثَمَانُونَ — thamānūna — Eighty — اسی\nتِسْعُونَ — tisʿūna — Ninety — نوے\nمِائَةٌ — miʾatun — Hundred — سو\nمِائَةٌ وَعَشَرَةٌ — miʾatun waʿasharatun — Hundred and ten — ایک سو دس\nمِائَةٌ وَعِشْرُونَ — miʾatun waʿishrūna — Hundred and twenty — ایک سو بیس\nمِائَةٌ وَثَلَاثُونَ — miʾatun wathalāthūna — Hundred and thirty — ایک سو تیس\nمِائَةٌ وَأَرْبَعُونَ — miʾatun waʾarbaʿūna — Hundred and forty — ایک سو چالیس\nمِائَةٌ وَخَمْسُونَ — miʾatun wakhamsūna — Hundred and fifty — ایک سو پچاس\nمِائَةٌ وَسِتُّونَ — miʾatun wasittūna — Hundred and sixty — ایک سو ساٹھ\nمِائَةٌ وَسَبْعُونَ — miʾatun wasabʿūna — Hundred and seventy — ایک سو ستر\nمِائَةٌ وَثَمَانُونَ — miʾatun wathamānūna — Hundred and eighty — ایک سو اسی\nمِائَةٌ وَتِسْعُونَ — miʾatun watisʿūna — Hundred and ninety — ایک سو نوے\nمِائَتَانِ — miʾatāni — Two hundred — دو سو\nثَلَاثُمِائَةٍ — thalāthumiʾatin — Three hundred — تین سو\nأَرْبَعُمِائَةٍ — arbaʿumiʾatin — Four hundred — چار سو\nخَمْسُمِائَةٍ — khamsumiʾatin — Five hundred — پانچ سو\nسِتُّمِائَةٍ — sittumiʾatin — Six hundred — چھ سو\nسَبْعُمِائَةٍ — sabʿumiʾatin — Seven hundred — سات سو\nثَمَانِيمِائَةٍ — thamānīmiʾatin — Eight hundred — آٹھ سو\nتِسْعُمِائَةٍ — tisʿumiʾatin — Nine hundred — نو سو\nأَلْفٌ — alfun — One thousand — ایک ہزار\nأَلْفٌ وَمِائَةٌ — alfun wamiʾatun — One thousand and one hundred — ایک ہزار ایک سو\nخَمْسَةُ آلَافٍ — khamsatu ālāfin — Five thousand — پانچ ہزار\nعَشَرَةُ آلَافٍ — ʿasharatu ālāfin — Ten thousand — دس ہزار\nمِائَةُ أَلْفٍ — miʾatu alfin — Hundred thousand — ایک لاکھ\nمِلْيُونٌ — milyūnun — One million — دس لاکھ\nالْأَوَّلُ — al-ʾawwalu — First — پہلا\nالثَّانِي — ath-thānī — Second — دوسرا\nالثَّالِثُ — ath-thālithu — Third — تیسرا\nالرَّابِعُ — ar-rābiʿu — Fourth — چوتھا\nالْخَامِسُ — al-khāmisu — Fifth — پانچواں\nالسَّادِسُ — as-sādisu — Sixth — چھٹا\nالسَّابِعُ — as-sābiʿu — Seventh — ساتواں\nالثَّامِنُ — ath-thāminu — Eighth — آٹھواں\nالتَّاسِعُ — at-tāsiʿu — Ninth — نواں\nالتَّاسِعَ عَشَرَ — at-tāsiʿa ʿashara — Nineteenth — انیسواں\nالْعِشْرُونَ — al-ʿishrūna — Twentieth — بیسواں\nالثَّلَاثُونَ — ath-thalāthūna — Thirtieth — تیسواں\nالْأَرْبَعُونَ — al-ʾarbaʿūna — Fortieth — چالیسواں\nالْخَمْسُونَ — al-khamsūna — Fiftieth — پچاسواں\nالسَّبْعُونَ — as-sabʿūna — Seventieth — سترواں\nالثَّمَانُونَ — ath-thamānūna — Eightieth — اسی واں\nالتِّسْعُونَ — at-tisʿūna — Ninetieth — نوے واں\nالْمِائَةُ — al-miʾatu — Hundredth — سواں\nالْأَلْفُ — al-ʾalfu — Thousandth — ہزارواں\nمَرَّةً — marratan — Once — ایک مرتبہ\nمَرَّتَيْنِ — marratayni — Twice — دو مرتبہ\nثَلَاثَ مَرَّاتٍ — thalātha marrātin — Thrice — تین مرتبہ\nأَرْبَعَ مَرَّاتٍ — arbaʿa marrātin — Four times — چار مرتبہ\nعَشْرَ مَرَّاتٍ — ʿashra marrātin — Ten times — دس مرتبہ\nمِائَةَ مَرَّةٍ — miʾata marratin — Hundred times — سو مرتبہ\nمُضَاعَفٌ — mudāʿafun — Double — ڈبل / دوگنا\nثَلَاثَةُ أَضْعَافٍ — thalāthatu adʿāfin — Threefold — تین گناہ\nأَرْبَعَةُ أَضْعَافٍ — arbaʿatu adʿāfin — Fourfold — چار گنا\nخَمْسَةُ أَضْعَافٍ — khamsatu adʿāfin — Fivefold — پانچ گنا\nعَشَرَةُ أَضْعَافٍ — ʿasharatu adʿāfin — Tenfold — دس گنا\nمِائَةُ ضِعْفٍ — miʾatu diʿfin — Hundredfold — سو گنا"
+    },
+    {
+     "title": "الْأَلْوَانُ — رنگ",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو چونتیسواں سبق",
+     "body": "الْأَلْوَانُ — al-ʾalwānu — Colours — رنگ\n\nلَوْنٌ بَاهِتٌ — lawnun bāhitun — Fade colour — پھیکا / کچا رنگ\nلَوْنٌ ثَابِتٌ — lawnun thābitun — Fast colour — پکا رنگ\nلَوْنٌ غَامِقٌ — lawnun ghāmiqun — Dark colour — گہرا رنگ\nأَبْيَضُ — abyadu — White — سفید\nأَسْوَدُ — aswadu — Black — کالا\nأَزْرَقُ — azraqu — Blue — نیلا\nأَحْمَرُ — ahmaru — Red — لال\nأَخْضَرُ — akhdaru — Green — ہرا\nأَسْمَرُ — asmaru — Brown colour — بادامی / سانولا\nبَنَفْسَجِيٌّ — banafsajiyyun — Violet — بنفشی\nوَرْدِيٌّ — wardiyyun — Rosy — گلابی\nأَصْفَرُ — asfaru — Yellow — پیلا\nرَمَادِيٌّ — ramādiyyun — Gray — بھورا / خاکی\nقِرْمِزِيٌّ — qirmiziyyun — Crimson — گلابی\nأُرْجُوَانِيٌّ — urjuwāniyyun — Purple — ارغوانی\nذَهَبِيٌّ — dhahabiyyun — Golden — سنہرا\nبُرْتُقَالِيٌّ — burtuqāliyyun — Orange — نارنجی"
+    },
+    {
+     "title": "الْعَالَمُ — دنیا",
+     "subtitle": "عربی انگلش اردو بول چال — ایک سو پینتیسواں سبق",
+     "body": "الْعَالَمُ — al-ʿālamu — The World — دنیا\n\nالْأَرْضُ — al-ʾardu — Earth — زمین\nالشَّمْسُ — ash-shamsu — Sun — سورج\nالْقَمَرُ — al-qamaru — Moon — چاند\nالنُّجُومُ — an-nujūmu — Stars — تارے\nشُرُوقُ الشَّمْسِ — shurūqu ash-shamsi — Sunrise — طلوع آفتاب\nغُرُوبُ الشَّمْسِ — ghurūbu ash-shamsi — Sunset — غروب آفتاب\nضَوْءُ الْقَمَرِ — dawʾu al-qamari — Moonlight — چاندنی\nجَبَلٌ — jabalun — Mountain — پہاڑ\nتَلَّةٌ — tallatun — Hill — پہاڑی\nقِمَّةٌ — qimmatun — Summit — چوٹی\nقِمَّةُ الْجَبَلِ — qimmatu al-jabali — Peak — پہاڑ کی چوٹی\nوَادٍ — wādin — Valley — وادی\nسَهْلٌ — sahlun — Plain — میدان\nسَاحِلٌ — sāhilun — Coast — ساحل\nشَاطِئٌ — shātiʾun — Seashore — ساحل\nبَرْقٌ — barqun — Lightning — بجلی\nكُورْنِيشٌ — kūrnīshun — Corniche — ساحل\nشِبْهُ جَزِيرَةٍ — shibhu jazīratin — Peninsula — جزیرہ نما\nالْقَارَّةُ — al-qārratu — Continent — براعظم\nشِبْهُ الْقَارَّةِ — shibhu al-qārrati — Subcontinent — برصغیر\nبَحْرٌ — bahrun — Sea — سمندر\nمُحِيطٌ — muhītun — Ocean — بحر اعظم\nأَمْوَاجٌ — amwājun — Waves — لہریں\nرَمْلٌ — ramlun — Sand — ریت\nصُخُورٌ — sukhūrun — Rocks — چٹانیں\nجَزِيرَةٌ — jazīratun — Island — جزیرہ\nصَحْرَاءُ — sahrāʾu — Desert — صحرا\nحِجَارَةٌ — hijāratun — Stone — پتھر\nمَاءٌ — māʾun — Water — پانی\nغُبَارٌ — ghubārun — Dust — گرد\nهَوَاءٌ — hawāʾun — Air — ہوا\nزَوْبَعَةٌ — zawbaʿatun — Hurricane — آندھی، طوفان\nعَاصِفَةٌ — ʿāsifatun — Cyclone — طوفان\nمَطَرٌ — matarun — Rain — بارش\nغُيُومٌ — ghuyūmun — Clouds — بادل\nرَعْدٌ — raʿdun — Thunder — گرج"
     }
    ]
   }
@@ -144974,6 +144999,501 @@
    "pl": "حُرُورٌ وَأَحَارِرُ",
    "gr": "جمع خلافِ قیاس ہے",
    "en": "heat",
+   "tr": ""
+  },
+  {
+   "fa": "تحذير",
+   "v": "تَحْذِيرٌ",
+   "ro": "tahdhīrun",
+   "ur": "تنبیہ، نوٹس",
+   "pos": "اسم",
+   "root": "ح ذ ر",
+   "pl": "تَحْذِيرَاتٌ",
+   "en": "notice; warning",
+   "tr": ""
+  },
+  {
+   "fa": "احترس",
+   "v": "اِحْتَرِسْ",
+   "ro": "ihtaris",
+   "ur": "ہوشیار رہو",
+   "pos": "فعل",
+   "root": "ح ر س",
+   "pl": "",
+   "en": "beware",
+   "tr": ""
+  },
+  {
+   "fa": "احذر",
+   "v": "اِحْذَرْ",
+   "ro": "ihdhar",
+   "ur": "خبردار رہو",
+   "pos": "فعل",
+   "root": "ح ذ ر",
+   "pl": "",
+   "en": "beware; caution",
+   "tr": ""
+  },
+  {
+   "fa": "ادفع",
+   "v": "اِدْفَعْ",
+   "ro": "idfaʿ",
+   "ur": "دھکا دو",
+   "pos": "فعل",
+   "root": "د ف ع",
+   "pl": "",
+   "en": "push",
+   "tr": ""
+  },
+  {
+   "fa": "خاص",
+   "v": "خَاصٌّ",
+   "ro": "khāssun",
+   "ur": "خاص، پرائیویٹ",
+   "pos": "صفت",
+   "root": "خ ص ص",
+   "pl": "",
+   "en": "private",
+   "tr": ""
+  },
+  {
+   "fa": "تحسين",
+   "v": "تَحْسِينٌ",
+   "ro": "tahsīnun",
+   "ur": "مرمت، بہتری",
+   "pos": "اسم",
+   "root": "ح س ن",
+   "pl": "",
+   "en": "repair; improvement",
+   "tr": ""
+  },
+  {
+   "fa": "مباع",
+   "v": "مُبَاعٌ",
+   "ro": "mubāʿun",
+   "ur": "فروخت شدہ",
+   "pos": "صفت",
+   "root": "ب ي ع",
+   "pl": "",
+   "en": "sold out",
+   "tr": ""
+  },
+  {
+   "fa": "حشيش",
+   "v": "حَشِيشٌ",
+   "ro": "hashīshun",
+   "ur": "گھاس",
+   "pos": "اسم",
+   "root": "ح ش ش",
+   "pl": "",
+   "en": "grass",
+   "tr": ""
+  },
+  {
+   "fa": "اضغط",
+   "v": "اِضْغَطْ",
+   "ro": "idghat",
+   "ur": "دباؤ",
+   "pos": "فعل",
+   "root": "ض غ ط",
+   "pl": "",
+   "en": "press",
+   "tr": ""
+  },
+  {
+   "fa": "محظورة",
+   "v": "مَحْظُورَةٌ",
+   "ro": "mahzūratun",
+   "ur": "ممنوعہ",
+   "pos": "صفت",
+   "root": "ح ظ ر",
+   "pl": "",
+   "en": "prohibited",
+   "tr": ""
+  },
+  {
+   "fa": "عسكرية",
+   "v": "عَسْكَرِيَّةٌ",
+   "ro": "ʿaskariyyatun",
+   "ur": "فوجی",
+   "pos": "صفت",
+   "root": "ع س ك ر",
+   "pl": "",
+   "en": "military",
+   "tr": ""
+  },
+  {
+   "fa": "حكومة",
+   "v": "حُكُومَةٌ",
+   "ro": "hukūmatun",
+   "ur": "حکومت",
+   "pos": "اسم",
+   "root": "ح ك م",
+   "pl": "حُكُومَاتٌ",
+   "en": "government",
+   "tr": ""
+  },
+  {
+   "fa": "إدارة",
+   "v": "إِدَارَةٌ",
+   "ro": "idāratun",
+   "ur": "شعبہ، انتظامیہ",
+   "pos": "اسم",
+   "root": "د و ر",
+   "pl": "إِدَارَاتٌ",
+   "en": "department; administration",
+   "tr": ""
+  },
+  {
+   "fa": "إمبراطورية",
+   "v": "إِمْبَرَاطُورِيَّةٌ",
+   "ro": "imbarātūriyyatun",
+   "ur": "سلطنت",
+   "pos": "اسم",
+   "root": "",
+   "pl": "إِمْبَرَاطُورِيَّاتٌ",
+   "en": "empire",
+   "tr": ""
+  },
+  {
+   "fa": "ملوكية",
+   "v": "مُلُوكِيَّةٌ",
+   "ro": "mulūkiyyatun",
+   "ur": "بادشاہت",
+   "pos": "اسم",
+   "root": "م ل ك",
+   "pl": "",
+   "en": "imperialism; monarchy",
+   "tr": ""
+  },
+  {
+   "fa": "ديمقراطية",
+   "v": "دِيمُقْرَاطِيَّةٌ",
+   "ro": "dīmuqrātiyyatun",
+   "ur": "جمہوریت",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "democracy",
+   "tr": ""
+  },
+  {
+   "fa": "إمبراطور",
+   "v": "إِمْبَرَاطُورٌ",
+   "ro": "imbarātūrun",
+   "ur": "شہنشاہ",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "emperor",
+   "tr": ""
+  },
+  {
+   "fa": "مندوب",
+   "v": "مَنْدُوبٌ",
+   "ro": "mandūbun",
+   "ur": "نمائندہ، کمشنر",
+   "pos": "اسم",
+   "root": "ن د ب",
+   "pl": "مَنْدُوبُونَ",
+   "en": "commissioner; delegate",
+   "tr": ""
+  },
+  {
+   "fa": "سام",
+   "v": "سَامٍ",
+   "ro": "sāmin",
+   "ur": "اعلیٰ، ہائی",
+   "pos": "صفت",
+   "root": "س م و",
+   "pl": "",
+   "en": "high",
+   "tr": ""
+  },
+  {
+   "fa": "مستعمرة",
+   "v": "مُسْتَعْمَرَةٌ",
+   "ro": "mustaʿmaratun",
+   "ur": "کالونی، نوآبادی",
+   "pos": "اسم",
+   "root": "ع م ر",
+   "pl": "مُسْتَعْمَرَاتٌ",
+   "en": "colony",
+   "tr": ""
+  },
+  {
+   "fa": "مرسوم",
+   "v": "مَرْسُومٌ",
+   "ro": "marsūmun",
+   "ur": "فرمان، حکم",
+   "pos": "اسم",
+   "root": "ر س م",
+   "pl": "مَرَاسِيمُ",
+   "en": "decree; ordinance",
+   "tr": ""
+  },
+  {
+   "fa": "وزارة",
+   "v": "وِزَارَةٌ",
+   "ro": "wizāratun",
+   "ur": "وزارت",
+   "pos": "اسم",
+   "root": "و ز ر",
+   "pl": "وِزَارَاتٌ",
+   "en": "ministry",
+   "tr": ""
+  },
+  {
+   "fa": "داخلية",
+   "v": "دَاخِلِيَّةٌ",
+   "ro": "dākhiliyyatun",
+   "ur": "داخلہ",
+   "pos": "صفت",
+   "root": "د خ ل",
+   "pl": "",
+   "en": "interior",
+   "tr": ""
+  },
+  {
+   "fa": "اقتصاد",
+   "v": "اِقْتِصَادٌ",
+   "ro": "iqtisādun",
+   "ur": "اقتصاد، معیشت",
+   "pos": "اسم",
+   "root": "ق ص د",
+   "pl": "",
+   "en": "economy",
+   "tr": ""
+  },
+  {
+   "fa": "أشغال",
+   "v": "أَشْغَالٌ",
+   "ro": "ashghālun",
+   "ur": "امور، کام",
+   "pos": "اسم",
+   "root": "ش غ ل",
+   "pl": "",
+   "en": "works",
+   "tr": ""
+  },
+  {
+   "fa": "تموين",
+   "v": "تَمْوِينٌ",
+   "ro": "tamwīnun",
+   "ur": "سپلائی، ترسیلات",
+   "pos": "اسم",
+   "root": "م و ن",
+   "pl": "",
+   "en": "food supply",
+   "tr": ""
+  },
+  {
+   "fa": "شؤون",
+   "v": "شُؤُونٌ",
+   "ro": "shuʾūnun",
+   "ur": "امور",
+   "pos": "اسم",
+   "root": "ش أ ن",
+   "pl": "",
+   "en": "affairs",
+   "tr": ""
+  },
+  {
+   "fa": "اجتماعية",
+   "v": "اِجْتِمَاعِيَّةٌ",
+   "ro": "ijtimāʿiyyatun",
+   "ur": "سماجی",
+   "pos": "صفت",
+   "root": "ج م ع",
+   "pl": "",
+   "en": "social",
+   "tr": ""
+  },
+  {
+   "fa": "مخابرات",
+   "v": "مُخَابَرَاتٌ",
+   "ro": "mukhābarātun",
+   "ur": "سراغ رسانی",
+   "pos": "اسم",
+   "root": "خ ب ر",
+   "pl": "",
+   "en": "intelligence",
+   "tr": ""
+  },
+  {
+   "fa": "مضاعف",
+   "v": "مُضَاعَفٌ",
+   "ro": "mudāʿafun",
+   "ur": "دوگنا، ڈبل",
+   "pos": "صفت",
+   "root": "ض ع ف",
+   "pl": "",
+   "en": "double",
+   "tr": ""
+  },
+  {
+   "fa": "باهت",
+   "v": "بَاهِتٌ",
+   "ro": "bāhitun",
+   "ur": "پھیکا، کچا",
+   "pos": "صفت",
+   "root": "ب ه ت",
+   "pl": "",
+   "en": "faded",
+   "tr": ""
+  },
+  {
+   "fa": "غامق",
+   "v": "غَامِقٌ",
+   "ro": "ghāmiqun",
+   "ur": "گہرا",
+   "pos": "صفت",
+   "root": "غ م ق",
+   "pl": "",
+   "en": "dark",
+   "tr": ""
+  },
+  {
+   "fa": "وردي",
+   "v": "وَرْدِيٌّ",
+   "ro": "wardiyyun",
+   "ur": "گلابی",
+   "pos": "صفت",
+   "root": "و ر د",
+   "pl": "",
+   "en": "rosy; pink",
+   "tr": ""
+  },
+  {
+   "fa": "قرمزي",
+   "v": "قِرْمِزِيٌّ",
+   "ro": "qirmiziyyun",
+   "ur": "قرمزی، گلابی",
+   "pos": "صفت",
+   "root": "",
+   "pl": "",
+   "en": "crimson",
+   "tr": ""
+  },
+  {
+   "fa": "أرجواني",
+   "v": "أُرْجُوَانِيٌّ",
+   "ro": "urjuwāniyyun",
+   "ur": "ارغوانی",
+   "pos": "صفت",
+   "root": "",
+   "pl": "",
+   "en": "purple",
+   "tr": ""
+  },
+  {
+   "fa": "شروق",
+   "v": "شُرُوقٌ",
+   "ro": "shurūqun",
+   "ur": "طلوع",
+   "pos": "اسم",
+   "root": "ش ر ق",
+   "pl": "",
+   "en": "sunrise",
+   "tr": ""
+  },
+  {
+   "fa": "غروب",
+   "v": "غُرُوبٌ",
+   "ro": "ghurūbun",
+   "ur": "غروب",
+   "pos": "اسم",
+   "root": "غ ر ب",
+   "pl": "",
+   "en": "sunset",
+   "tr": ""
+  },
+  {
+   "fa": "قمة",
+   "v": "قِمَّةٌ",
+   "ro": "qimmatun",
+   "ur": "چوٹی",
+   "pos": "اسم",
+   "root": "ق م م",
+   "pl": "قِمَمٌ",
+   "en": "summit; peak",
+   "tr": ""
+  },
+  {
+   "fa": "واد",
+   "v": "وَادٍ",
+   "ro": "wādin",
+   "ur": "وادی",
+   "pos": "اسم",
+   "root": "و د ي",
+   "pl": "أَوْدِيَةٌ",
+   "en": "valley",
+   "tr": ""
+  },
+  {
+   "fa": "كورنيش",
+   "v": "كُورْنِيشٌ",
+   "ro": "kūrnīshun",
+   "ur": "ساحل",
+   "pos": "اسم",
+   "root": "",
+   "pl": "",
+   "en": "corniche",
+   "tr": ""
+  },
+  {
+   "fa": "أمواج",
+   "v": "أَمْوَاجٌ",
+   "ro": "amwājun",
+   "ur": "لہریں",
+   "pos": "اسم",
+   "root": "م و ج",
+   "pl": "",
+   "en": "waves",
+   "tr": ""
+  },
+  {
+   "fa": "صخور",
+   "v": "صُخُورٌ",
+   "ro": "sukhūrun",
+   "ur": "چٹانیں",
+   "pos": "اسم",
+   "root": "ص خ ر",
+   "pl": "",
+   "en": "rocks",
+   "tr": ""
+  },
+  {
+   "fa": "غبار",
+   "v": "غُبَارٌ",
+   "ro": "ghubārun",
+   "ur": "گرد",
+   "pos": "اسم",
+   "root": "غ ب ر",
+   "pl": "",
+   "en": "dust",
+   "tr": ""
+  },
+  {
+   "fa": "زوبعة",
+   "v": "زَوْبَعَةٌ",
+   "ro": "zawbaʿatun",
+   "ur": "آندھی، طوفان",
+   "pos": "اسم",
+   "root": "ز ب ع",
+   "pl": "زَوَابِعُ",
+   "en": "hurricane",
+   "tr": ""
+  },
+  {
+   "fa": "غيوم",
+   "v": "غُيُومٌ",
+   "ro": "ghuyūmun",
+   "ur": "بادل",
+   "pos": "اسم",
+   "root": "غ ي م",
+   "pl": "",
+   "en": "clouds",
    "tr": ""
   }
  ],
